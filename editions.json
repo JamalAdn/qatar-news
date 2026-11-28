@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-11-28-pm",
+   "runAt": "2026-11-28T13:35:00Z",
+   "label": "Sat 28 Nov · Afternoon",
+   "brief": "Coverage focused on Qatar was quiet in the tracked outlets over the last day, with most Qatar references appearing inside wider reporting on the US blockade of Iran, Hormuz and Gaza. Earlier reporting on Qatari mediation between Iran and the US and on Qatar's LNG exports has already been published.",
+   "stories": [],
+   "mentions": []
+  },
+  {
    "id": "2026-11-28-am",
    "runAt": "2026-11-28T00:15:00Z",
    "label": "Sat 28 Nov · Morning",
