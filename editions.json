@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-11-29-am",
+   "runAt": "2026-11-28T22:40:00Z",
+   "label": "Sat 28 Nov · Evening",
+   "brief": "Qatar coverage was quiet over the last day, with no new stories from tracked outlets beyond items already published on Qatari and Pakistani mediation between Iran and the US and on Qatar's LNG exports. Most Qatar-related headlines were about the Formula 1 Qatar Grand Prix. Wider US and Israeli coverage focused on the Iran blockade and Hormuz standoff.",
+   "stories": [],
+   "mentions": []
+  },
+  {
    "id": "2026-11-28-pm",
    "runAt": "2026-11-28T13:35:00Z",
    "label": "Sat 28 Nov · Afternoon",
