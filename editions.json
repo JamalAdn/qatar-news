@@ -1,6 +1,37 @@
 {
  "editions": [
   {
+   "id": "2026-11-29-pm",
+   "runAt": "2026-11-29T13:50:00Z",
+   "label": "Sun 29 Nov · Evening",
+   "brief": "Qatar coverage was light over the last day. The main thread was Hamas tightening security around its leaders abroad, with Doha recalled as the site of the September 2025 Israeli strike. Israeli outlets framed the story around fears of new Israeli targeting, while US outlets gave Qatar little attention beyond the Formula 1 Grand Prix.",
+   "stories": [
+    {
+     "outlet": "i24NEWS",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Hamas Tightens Security Around Leaders Abroad Over Fears Of Israeli Strikes",
+     "url": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-hamas-tightens-security-around-leaders-abroad-over-fears-of-israeli-strikes",
+     "published": "2026-11-29T07:18:00Z",
+     "summary": "Hamas has reinforced protection for Khalil al-Hayya and other negotiators abroad after Israeli threats, recalling the September 2025 Israeli strike on its delegation in Doha.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Israel Hayom",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Hamas fears Israel will try to kill Khalil al-Hayya",
+     "url": "https://www.israelhayom.com/2026/11/29/hamas-fears-israel-assassinate-khalil-al-hayya/",
+     "published": "2026-11-29T07:56:13Z",
+     "summary": "Israel Hayom reports that senior Hamas figures fear Israeli assassination attempts as the second phase of the Gaza ceasefire approaches.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": []
+  },
+  {
    "id": "2026-11-29-am",
    "runAt": "2026-11-28T22:40:00Z",
    "label": "Sat 28 Nov · Evening",
