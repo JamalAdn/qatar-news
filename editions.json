@@ -1,6 +1,27 @@
 {
  "editions": [
   {
+   "id": "2026-11-30-am",
+   "runAt": "2026-11-29T22:50:28Z",
+   "label": "Mon 30 Nov · Morning",
+   "brief": "Qatar coverage was thin overnight, with most Qatar headlines about the Formula 1 Grand Prix in Doha. The one new political item came from Israeli press, which reported on Qatari warnings to Hamas about Mohammed Dahlan, while other Qatar-related stories on Hamas leadership security and Iran mediation had already been published.",
+   "stories": [
+    {
+     "outlet": "Israel Hayom",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "\"He is the devil\": how Qatar warned Hamas about Dahlan",
+     "original_headline": "\"הוא השטן\": כך קטאר הזהירה את חמאס מפני דחלאן",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UM3FHcllOd0tjVHJpVnVseEp4VTUxYzVLSWY2M29XUUVVM1VNdXA1VzBlVFNqcWIzYlhuMUNHbktQVlNmY1ViSXdVT1VSMlhQTy1WLUt1WjFjclc1TUttNVVKTjNFa1Z2LVhfUWlmUnB2V3VvQlhwekpNRGttVFU?oc=5",
+     "published": "2026-11-29T11:28:27Z",
+     "summary": "Israel Hayom reports on Qatar cautioning Hamas against Mohammed Dahlan, the exiled Palestinian figure, in terms described as harsh.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": []
+  },
+  {
    "id": "2026-11-29-pm",
    "runAt": "2026-11-29T13:50:00Z",
    "label": "Sun 29 Nov · Evening",
