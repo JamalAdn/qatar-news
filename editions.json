@@ -1,6 +1,31 @@
 {
  "editions": [
   {
+   "id": "2026-12-01-am",
+   "runAt": "2026-12-01T07:12:15Z",
+   "label": "Tue 1 Dec · Morning",
+   "brief": "Qatar coverage was quiet in the tracked outlets overnight. Qatar appeared mainly as a background player in wider reporting on oil and LNG supply disruption from the Iran war and on Gaza disarmament and stabilization plans. US outlets leaned toward energy markets and Trump's Hamas stance, while Israeli outlets focused on Netanyahu's Iran strike debate.",
+   "stories": [],
+   "mentions": [
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "headline": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
+     "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78",
+     "published": "2026-12-01T07:05:00Z",
+     "context": "References Qatar in coverage of Middle East energy supply disruption."
+    },
+    {
+     "outlet": "Newsmax",
+     "region": "US",
+     "headline": "Trump Stands Firm on Disarming Hamas After Gaza Briefing",
+     "url": "https://www.newsmax.com/us/trump-stands-firm-on-disarming-hamas-after-gaza-briefing/2026/11/30/id/1277973/",
+     "published": "2026-12-01T01:25:22Z",
+     "context": "References Qatar in coverage of Gaza talks and Hamas disarmament."
+    }
+   ]
+  },
+  {
    "id": "2026-11-30-pm",
    "runAt": "2026-11-30T16:02:29Z",
    "label": "Mon 30 Nov · Evening",
