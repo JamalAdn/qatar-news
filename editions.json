@@ -1,6 +1,84 @@
 {
  "editions": [
   {
+   "id": "2026-12-02-am",
+   "runAt": "2026-12-01T23:10:00Z",
+   "label": "Tue 1 Dec · Evening",
+   "brief": "Coverage centered on Qatar's continuing effort to revive stalled US-Iran talks, a new Saudi-Qatari defense cooperation agreement, and Doha's diplomacy toward Lebanon. Israeli outlets carried all of the main items, while US outlets mostly touched Qatar within wider Iran and oil coverage.",
+   "stories": [
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatar touts efforts to revive US-Iran talks despite months-long deadlock",
+     "url": "https://www.timesofisrael.com/qatar-touts-efforts-to-revive-us-iran-talks-despite-months-long-deadlock/",
+     "published": "2026-12-01T15:22:09Z",
+     "summary": "A Qatari Foreign Ministry official said contacts among all parties continue to revive the stalled US-Iran talks, which remain stuck over the Strait of Hormuz, and urged pressure on Israel over the Gaza agreement.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Saudi Arabia, Qatar sign defense cooperation agreement, says defense minister",
+     "url": "https://www.jpost.com/middle-east/article-916797",
+     "published": "2026-12-01T21:46:21Z",
+     "summary": "Saudi Arabia announced a defense cooperation agreement with Qatar, with no details released, as Houthi attacks on the kingdom continue.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Saudi Arabia, Qatar sign agreement for defense cooperation",
+     "url": "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-qatar-sign-agreement-for-defense-cooperation/",
+     "published": "2026-12-01T21:27:12Z",
+     "summary": "The Saudi defense minister said on X that the two Gulf states signed a defense pact, amid ongoing Houthi attacks on Saudi Arabia.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatari PM tells Beirut counterpart: 'Support Lebanon's territorial integrity'",
+     "url": "https://www.ynetnews.com/article/12nf6b7gt",
+     "published": "2026-12-01T21:33:50Z",
+     "summary": "Qatar's prime minister phoned Lebanon's prime minister to discuss easing regional tensions and affirmed support for Lebanon's stability and territorial integrity.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Breitbart",
+     "region": "US",
+     "headline": "Iran's Terrorist IRGC Threatens Attacks on American Data Centers",
+     "url": "https://www.breitbart.com/middle-east/2026/12/01/irans-terrorist-irgc-threatens-attacks-on-american-data-centers/",
+     "published": "2026-12-01T20:38:03Z",
+     "context": "References Qatar in coverage of Iran-US escalation."
+    },
+    {
+     "outlet": "Newsmax",
+     "region": "US",
+     "headline": "Trump Rejects Iran Deal, Seeks Lasting Peace",
+     "url": "https://www.newsmax.com/politics/donald-trump-agreement-iran/2026/12/01/id/1278081/",
+     "published": "2026-12-01T19:06:54Z",
+     "context": "References Qatar in coverage of the stalled US-Iran talks."
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "headline": "Oil Futures Rise as Middle East Tensions Persist",
+     "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e",
+     "published": "2026-12-01T20:30:00Z",
+     "context": "References Qatar in coverage of oil markets and Middle East supply disruption."
+    }
+   ]
+  },
+  {
    "id": "2026-12-01-am",
    "runAt": "2026-12-01T07:12:15Z",
    "label": "Tue 1 Dec · Morning",
