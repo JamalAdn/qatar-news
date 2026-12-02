@@ -1,6 +1,81 @@
 {
  "editions": [
   {
+   "id": "2026-12-02-pm",
+   "runAt": "2026-12-02T14:05:00Z",
+   "label": "Wed 2 Dec · Afternoon",
+   "brief": "Qatar coverage centered on regional security and diplomacy, with a new Saudi-Qatari defense cooperation agreement and a report on US-made AI chips headed to Qatar and Israel. Haaretz returned to the Qatargate affair in Israel, while US outlets mostly referenced Qatar within wider Iran war and Gulf shipping stories.",
+   "stories": [
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Saudi Arabia, Qatar sign defense cooperation agreement, says defense minister",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04S0wxckNJSm1ZTjhPWnBRLXgzUTJHQ2VCSmUzZi1TRUpZVXg1SjNjcjdUVk93UmJVTXFoSDdRYnBsX0lLWUZEV211Sjhld3BMUGFPb1pnWklNcFV2?oc=5",
+     "published": "2026-12-01T21:46:21Z",
+     "summary": "Saudi Arabia's defense minister said the kingdom and Qatar signed a defense cooperation agreement.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "lang": "en",
+     "headline": "Israel and Qatar to get up to 500,000 US-made chips combined for AI build-out",
+     "url": "https://cn.wsj.com/articles/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-dc1d39bd",
+     "published": "2026-12-01T14:38:00Z",
+     "summary": "A Chinese-language WSJ edition reports that Israel and Qatar together will receive up to 500,000 American-made chips for AI infrastructure.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Haaretz",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Avatars From Israel's Qatargate Affair Now Defend Genocidal Militia in Sudan",
+     "url": "https://www.haaretz.com/israel-news/security-aviation/2026-12-02/ty-article-magazine/.premium/avatars-from-israels-qatargate-affair-now-defend-genocidal-militia-in-sudan/000001a2-312c-df92-a1ff-71effe1b0000",
+     "published": "2026-12-02T12:01:00Z",
+     "summary": "The piece links figures from Israel's Qatargate affair to current public defense of a militia in Sudan.",
+     "kind": "analysis",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Gulf oil exports edge down in November as ship attacks stay near record high",
+     "url": "https://www.reuters.com/business/energy/gulf-oil-exports-edge-down-november-ship-attacks-stay-near-record-high-2026-12-02/",
+     "published": "2026-12-02T12:53:15Z",
+     "context": "References Qatar in coverage of Gulf energy exports and shipping attacks."
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "headline": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions",
+     "url": "https://www.wsj.com/business/energy-oil-prices-rise-as-attacks-on-shipping-renew-supply-concerns-72f9a67f",
+     "published": "2026-12-02T13:22:51Z",
+     "context": "References Qatar in coverage of oil markets and Gulf shipping risks."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "Wire",
+     "headline": "Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation",
+     "url": "https://apnews.com/article/iran-war-oil-hormuz-persian-gulf-shipping-a91bc13d2af0266fc0dcfb4344165481",
+     "published": "2026-12-02T10:44:29Z",
+     "context": "References Qatar in coverage of Hormuz shipping and the Iran war."
+    },
+    {
+     "outlet": "Newsmax",
+     "region": "US",
+     "headline": "Pope Leo XIV Condemns Israeli Settlers' Attacks on West Bank Churches, and Other Mideast News",
+     "url": "https://www.newsmax.com/world/globaltalk/mideast-israel-palestinians-iran-yemen-december-2-2026/2026/12/02/id/1278157/",
+     "published": "2026-12-02T12:00:36Z",
+     "context": "References Qatar in a daily roundup of Middle East news."
+    }
+   ]
+  },
+  {
    "id": "2026-12-02-am",
    "runAt": "2026-12-01T23:10:00Z",
    "label": "Tue 1 Dec · Evening",
