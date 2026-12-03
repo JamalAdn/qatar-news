@@ -1,6 +1,68 @@
 {
  "editions": [
   {
+   "id": "2026-12-03-pm",
+   "runAt": "2026-12-03T18:24:41Z",
+   "label": "Thu 3 Dec · Evening",
+   "brief": "Coverage centered on the Justice Department's refusal to release its legal memo on the Qatari jet donated for Trump's use, reported by several US outlets. Other pieces looked at White House claims about foreign influence on commentators and Qatari funding links at a US university. Israeli outlets carried little new Qatar-focused reporting in this window.",
+   "stories": [
+    {
+     "outlet": "The Daily Wire",
+     "region": "US",
+     "lang": "en",
+     "headline": "DOJ Refuses To Disclose Key Document On Qatari Air Force One",
+     "url": "https://www.dailywire.com/news/doj-refuses-to-disclose-key-document-on-qatari-air-force-one",
+     "published": "2026-12-03T18:04:38Z",
+     "summary": "The Justice Department is declining to release a legal memo on the Qatari-donated jet for Trump, according to the report.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Washington Examiner",
+     "region": "US",
+     "lang": "en",
+     "headline": "DOJ refuses to make Qatari Air Force One legal memo public",
+     "url": "https://www.washingtonexaminer.com/news/justice/4821483/doj-refuses-qatar-air-force-one-legal-memo-public/",
+     "published": "2026-12-03T16:12:05Z",
+     "summary": "The Justice Department is withholding the legal memo that backed accepting the Qatari jet, drawing criticism over transparency.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "White House: Iran, Qatar, Russia and China use Tucker Carlson's shows as propaganda",
+     "url": "https://www.ynetnews.com/article/n7fm9chrm",
+     "published": "2026-12-03T17:10:10Z",
+     "summary": "The White House said foreign governments including Qatar exploit the commentator's programs for propaganda purposes.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Washington Free Beacon",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatari Foreign Agent Turned George Mason University Board Member Helps School's 'Peace' Center Solicit Donations From Hamas-Friendly Gulf State",
+     "url": "https://freebeacon.com/democrats/qatari-foreign-agent-turned-george-mason-university-board-member-helps-schools-peace-center-solicit-donations-from-hamas-friendly-gulf-state/",
+     "published": "2026-12-03T10:05:39Z",
+     "summary": "The report examines a former registered Qatari foreign agent on the university board who helps a campus peace center seek funds from Qatar.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "The New York Times",
+     "region": "US",
+     "headline": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+     "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+     "published": "2026-12-03T16:57:12Z",
+     "context": "References Qatar in coverage of Gulf security and the regional economic fallout of the Iran war."
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-am",
    "runAt": "2026-12-03T04:15:00Z",
    "label": "Thu 3 Dec · Morning",
