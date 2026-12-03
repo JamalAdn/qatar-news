@@ -1,6 +1,65 @@
 {
  "editions": [
   {
+   "id": "2026-12-03-am",
+   "runAt": "2026-12-03T04:15:00Z",
+   "label": "Thu 3 Dec · Morning",
+   "brief": "Qatar coverage centered on energy and Washington politics. Poland's Orlen ended one of its long-term LNG contracts with QatarEnergy citing force majeure, while US outlets reported the administration's refusal to release a legal memo on the Qatari jet donated for use as Air Force One. A Free Press report also described a White House review naming Qatar among states that amplify US commentators. Israeli outlets were quiet on Qatar-specific stories in this window.",
+   "stories": [
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "lang": "en",
+     "headline": "Poland's Orlen cancels Qatar LNG supply deal after months of force majeure",
+     "url": "https://www.wsj.com/finance/commodities-futures/polands-orlen-cancels-qatar-lng-supply-deal-after-months-of-force-majeure-88f37e7b",
+     "published": "2026-12-03T03:05:33Z",
+     "summary": "Orlen has terminated one of its long-term LNG supply contracts with QatarEnergy, citing the force majeure that has disrupted Qatari deliveries.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Washington Times",
+     "region": "US",
+     "lang": "en",
+     "headline": "Trump administration invokes executive privilege to avoid turning over Qatari Air Force One memo",
+     "url": "https://www.washingtontimes.com/news/2026/dec/2/trump-administration-invokes-executive-privilege-avoid-turning-qatari/",
+     "published": "2026-12-02T23:56:42Z",
+     "summary": "The administration is citing executive privilege to withhold a legal memo about the Qatari jet donated for presidential use.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Newsmax",
+     "region": "US",
+     "lang": "en",
+     "headline": "DOJ Denies Request for Memo on Donated Qatari Jet",
+     "url": "https://www.newsmax.com/us/doj-qatar-air-force-one/2026/12/02/id/1278274/",
+     "published": "2026-12-03T00:24:29Z",
+     "summary": "The Justice Department has rejected a request to release its memo on the Qatari jet donated for use as Air Force One.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "The Free Press",
+     "region": "US",
+     "headline": "How Foreign Adversaries Use Tucker Carlson to Advance Their Agendas",
+     "url": "https://www.thefp.com/p/tucker-carlson-national-security-council-report",
+     "published": "2026-12-03T01:37:02Z",
+     "context": "Reports an internal National Security Council paper that lists Qatar alongside Russia, Iran and China as states amplifying US commentators who oppose military action."
+    },
+    {
+     "outlet": "New York Post",
+     "region": "US",
+     "headline": "NYC's priciest pied-à-terre tax bills revealed, including Qatar, Ken Griffin and Steve Cohen",
+     "url": "https://nypost.com/2026/12/02/us-news/nycs-priciest-pied-a-terre-tax-bills-revealed-including-qatar-ken-griffin-and-steve-cohen/",
+     "published": "2026-12-02T22:58:00Z",
+     "context": "Names the Qatari government as owing the largest pied-à-terre bill, for a Manhattan mansion."
+    }
+   ]
+  },
+  {
    "id": "2026-12-02-pm",
    "runAt": "2026-12-02T14:05:00Z",
    "label": "Wed 2 Dec · Afternoon",
