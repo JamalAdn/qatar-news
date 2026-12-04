@@ -1,6 +1,26 @@
 {
  "editions": [
   {
+   "id": "2026-12-04-am",
+   "runAt": "2026-12-04T05:35:00Z",
+   "label": "Fri 4 Dec · Morning",
+   "brief": "Qatar coverage was light overnight, dominated by the continuing dispute over the Qatari jet offered for use as Air Force One. The Jerusalem Post carried the latest on the Justice Department withholding the legal memo that approved it. No new US or Israeli framing differences emerged beyond what earlier editions covered.",
+   "stories": [
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "US Justice Department invokes executive privilege to keep Qatari Air Force One approval memo secret",
+     "url": "https://www.jpost.com/international/article-917039",
+     "published": "2026-12-03T19:28:09Z",
+     "summary": "The Justice Department is withholding a May 2025 legal memo approving acceptance of a $400 million Qatari jet for presidential use, citing executive privilege in a press freedom group lawsuit.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": []
+  },
+  {
    "id": "2026-12-03-pm",
    "runAt": "2026-12-03T18:24:41Z",
    "label": "Thu 3 Dec · Evening",
