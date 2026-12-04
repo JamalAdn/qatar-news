@@ -1,6 +1,116 @@
 {
  "editions": [
   {
+   "id": "2026-12-05-am",
+   "runAt": "2026-12-04T23:28:01Z",
+   "label": "Fri 4 Dec · Evening",
+   "brief": "Qatar's role as a go-between on Iran dominated coverage, with US and Israeli outlets reporting that Vice President Vance met Qatari and Emirati officials to coordinate messages to Tehran. Qatar's emir also spoke with Trump about Gaza aid and maritime security, and Qatar said 76 countries signed a declaration protecting mediators. US outlets stressed the diplomatic push, while Israeli outlets largely relayed it as a report and added the Gaza angle.",
+   "stories": [
+    {
+     "outlet": "Axios",
+     "region": "US",
+     "lang": "en",
+     "headline": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
+     "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
+     "published": "2026-12-04T20:18:05Z",
+     "summary": "Vice President Vance met senior Qatari and Emirati officials to align messages being passed to Iran amid stalled diplomacy.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Israel Hayom",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Vance meets Qatari, Emirati officials to coordinate messages to Iran",
+     "url": "https://www.israelhayom.com/2026/12/05/vance-meets-qatari-emirati-officials-to-coordinate-messages-to-iran/",
+     "published": "2026-12-04T22:03:52Z",
+     "summary": "Israel Hayom reports Vance held talks with Qatari and Emirati officials to coordinate how Washington and the Gulf approach Iran.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Newsmax",
+     "region": "US",
+     "lang": "en",
+     "headline": "Report: Vance Meets Gulf Officials on Stalled Iran Diplomacy",
+     "url": "https://www.newsmax.com/politics/jd-vance-steve-witkoff-jared-kushner/2026/12/04/id/1278503/",
+     "published": "2026-12-04T21:44:17Z",
+     "summary": "Newsmax relays reports that Vance met Gulf officials as Iran diplomacy remains stalled.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Report: Vance Meets With Senior Officials From Qatar and UAE to Coordinate Messages to Iran",
+     "url": "https://www.ynetnews.com/article/2qt297h4b",
+     "published": "2026-12-04T19:29:42Z",
+     "summary": "Ynet reports Vance met senior Qatari and Emirati officials to coordinate messages sent to Tehran.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Times of Israel (Reuters)",
+     "region": "Wire",
+     "lang": "en",
+     "headline": "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza",
+     "url": "https://www.reuters.com/world/middle-east/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-gaza-2026-12-04/",
+     "published": "2026-12-04T20:45:48Z",
+     "summary": "Qatar's emir and President Trump spoke by phone about regional diplomacy, maritime security and the situation in Gaza.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Doha: Qatari Emir and Trump Spoke, Discussed 'Getting Aid Into Gaza Strip'",
+     "url": "https://www.ynetnews.com/article/kd1vtxta0",
+     "published": "2026-12-04T20:42:59Z",
+     "summary": "Doha said the emir and Trump discussed getting aid into Gaza during their call.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "Doha: Qatari Emir and Trump Spoke, Discussed 'Getting Aid Into Gaza Strip'",
+     "original_headline": "דוחא: אמיר קטאר וטראמפ שוחחו, דנו על \"הכנסת הסיוע לרצועת עזה\"",
+     "url": "https://www.ynet.co.il/news/article/bkvkeoelxg",
+     "published": "2026-12-04T20:42:52Z",
+     "summary": "Hebrew edition of Ynet's report on the call between Qatar's emir and Trump about Gaza aid.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Kan",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "Qatar says 76 countries signed the Doha Declaration on protecting mediation in armed conflicts",
+     "original_headline": "קטר הודיעה כי 76 מדינות חתמו על \"הצהרת דוחה להגנה על תיווך בסכסוכים חמושים\", ובה התחייבות לא לתקוף מדינות מתווכות או את נציגיהן",
+     "url": "https://www.kan.org.il/content/kan-news/defense/live-1126373/liveid-1126559/",
+     "published": "2026-12-04T20:53:40Z",
+     "summary": "Qatar announced that 76 states signed a declaration pledging not to attack mediating states or their representatives.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "National Review",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatar and the Iran War's Domestic Front",
+     "url": "https://www.nationalreview.com/corner/qatar-and-the-iran-war-s-domestic-front",
+     "published": "2026-12-04T15:25:03Z",
+     "summary": "A National Review Corner post examines Qatar's role in connection with the Iran war.",
+     "kind": "opinion",
+     "major": false
+    }
+   ],
+   "mentions": []
+  },
+  {
    "id": "2026-12-04-am",
    "runAt": "2026-12-04T05:35:00Z",
    "label": "Fri 4 Dec · Morning",
