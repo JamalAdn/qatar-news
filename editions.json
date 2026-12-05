@@ -1,6 +1,35 @@
 {
  "editions": [
   {
+   "id": "2026-12-06-am",
+   "runAt": "2026-12-05T22:50:00Z",
+   "label": "Sat 5 Dec · Evening",
+   "brief": "Coverage of Qatar was light this evening after a busy day on its mediation role in the US-Iran standoff. The Times of Israel reported that the top diplomats of Iran and Saudi Arabia met in Doha amid the Saudi fight with the Houthis, which keeps Doha in view as a regional meeting point. Wider Iran war reporting from US and Israeli outlets focused on the downed US F-16 near Hormuz, with Qatar mostly a background venue.",
+   "stories": [
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Top diplomats of Iran and Saudi Arabia meet in Doha amid fight with Houthis",
+     "url": "https://www.timesofisrael.com/liveblog_entry/top-diplomats-of-iran-and-saudi-arabia-meet-in-doha-amid-fight-with-houthis/",
+     "published": "2026-12-05T19:07:14Z",
+     "summary": "The Iranian and Saudi foreign ministers met in the Qatari capital as Riyadh confronts Houthi attacks.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Associated Press",
+     "region": "Wire",
+     "headline": "Iran claims 5 oil tankers have exploded, and other Mideast news",
+     "url": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c",
+     "published": "2026-12-05T20:41:00Z",
+     "context": "Mideast news roundup that includes coverage tied to the Doha Forum."
+    }
+   ]
+  },
+  {
    "id": "2026-12-05-pm",
    "runAt": "2026-12-05T13:41:06Z",
    "label": "Sat 5 Dec · Afternoon",
