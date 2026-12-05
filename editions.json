@@ -1,6 +1,181 @@
 {
  "editions": [
   {
+   "id": "2026-12-05-pm",
+   "runAt": "2026-12-05T13:41:06Z",
+   "label": "Sat 5 Dec · Afternoon",
+   "brief": "Qatar coverage centred on its mediation role in the US-Iran standoff, with reports that Vice President Vance met Qatari and Emirati officials to coordinate messages to Tehran and Qatar's prime minister saying Doha remains hopeful. The Doha Forum drew frustration over the Iran war and Gaza, and Qatar said 76 countries backed a declaration protecting mediators. US and Israeli outlets mostly framed Qatar as a diplomatic channel, while Israeli outlets also relayed Syrian comments on mediation and a US conservative outlet examined Qatar's wartime position.",
+   "stories": [
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatar still hopeful on Iran-US mediation efforts, PM says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/qatar-still-hopeful-on-iran-us-mediation-efforts-pm-says",
+     "published": "2026-12-05T09:41:41Z",
+     "summary": "Qatar's prime minister said Doha remains hopeful that its mediation can bridge the gap between Washington and Tehran.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "lang": "en",
+     "headline": "Hormuz disruption to delay Qatar's North Field expansion, minister says",
+     "url": "https://www.reuters.com/business/energy/hormuz-disruption-delay-qatars-north-field-expansion-minister-says-2026-12-05/",
+     "published": "2026-12-05T10:27:43Z",
+     "summary": "Qatar's energy minister said disruption in the Strait of Hormuz will push back the timeline for expanding the North Field gas project.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Axios",
+     "region": "US",
+     "lang": "en",
+     "headline": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLLWxpWkI0ZFlVcUprM2J0RkxKdVdfTjJLaUUxLTFhTUhNNm5fVmxOb2YtZjZyMW42VnB4M181VnVJaHdzYW9KRExXYjNNcHg0ZmhnM09WZTZHNkx6UVVYVjdHOWF0d1FJeEtzaW42dGdIdjg?oc=5",
+     "published": "2026-12-05T07:47:03Z",
+     "summary": "Vice President Vance reportedly met Qatari and Emirati officials to line up messaging to Iran as diplomacy stalls.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "JD Vance coordinates diplomatic outreach to Iran through Qatar, UAE",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zb3k1SmF5UDlFVUZncVMxR1EtcU1iYVZVaUFOVjJqR0lBQU4yOHVoaGd4M01taDRDUk5jMnRhaUVPZU96MXNnT0h2OEtRQTg4dXFLTUkyTVYyYXV2czZ6U2dpS0YyZGs3Qnc?oc=5",
+     "published": "2026-12-05T00:11:34Z",
+     "summary": "The report says Vance is routing contacts with Tehran through Qatari and Emirati officials.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Report: Vance meets senior officials from Qatar and UAE to coordinate messages to Iran",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03QzFKQTN3WklIc3JaYUNSalB1emFFZmtRZkJyVThRX2NTTjFOUEM3QlFzRU1tVVlPNThzWGFpcVA4YTlOc245VFQyaDhSS1hVcG4wQQ?oc=5",
+     "published": "2026-12-04T19:29:42Z",
+     "summary": "Ynet relayed reports that Vance met senior Qatari and Emirati officials to coordinate messages to Iran.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Report: Vance meets Gulf officials to open communication channels with Tehran",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU1pGbTBhclZ0enpmNWxac3NRUlBxajRDNzBYUHRFaDdLc0tfN3ZVcXNLNi1kMElpeWN1UU5KQ0tJV3QyVmNKa05xNTdXLXBNMzRPWUNwQXBuTEN2aTFjVkFCNktOTGRycklrODBRYXhGTnlPUEFEbmhxOGZwTHRYZ1FTZlMyd1hpX29Pa1RPYWxPdXZFbUF1UjdXQWJadlJoZXByVTJFUXV1U3ZESmhlTnFEaklzaE83YnlxemwwOA?oc=5",
+     "published": "2026-12-04T19:50:00Z",
+     "summary": "The Times of Israel cited reports that Vance met Gulf officials, including Qatari ones, to open channels to Iran.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Newsmax",
+     "region": "US",
+     "lang": "en",
+     "headline": "Report: Vance meets Gulf officials on stalled Iran diplomacy",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVkhkbVBSbTFCRDRhUlVfdHZOZ3FVem1YWHNPeUxnbWFNMzJmQTFTS0lxUmx6ZVRhN08xczRFNjhwdndFR2s3ZUQ3dWIzaF8wS0J3c3NpemVXbzJhX1BULU5TQkJLaC10UUFCVG1yVFJxVmVGN19YOGtma3hZZGZVZ0ZBZVJnaGplUXdNYVoxV2dFUXhNY2FB?oc=5",
+     "published": "2026-12-04T21:44:17Z",
+     "summary": "Newsmax reported that Vance met Gulf officials as US-Iran diplomacy remains stalled.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Washington Post",
+     "region": "US",
+     "lang": "en",
+     "headline": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on",
+     "url": "https://www.newsmax.com/world/globaltalk/doha-forum-gaza-israel-iran-us-war/2026/12/05/id/1278547/",
+     "published": "2026-12-05T10:46:12Z",
+     "summary": "Leaders gathered at the Doha Forum expressed frustration over the continuing US-Iran war and Israeli strikes in Gaza.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Doha: Qatari emir and Trump spoke, discussed getting aid into Gaza",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwdnFPWjVSOFF0OFY4RUZnZUNkQ25xbWUxSkxLSTNINW9rWEV4aW1jZm1ILTNpZDY1VkhBdmtyeVN0NnBGQXo3S2VwdURHUGs0QnBWaA?oc=5",
+     "published": "2026-12-04T20:42:59Z",
+     "summary": "Qatar said its emir and President Trump discussed regional developments and bringing aid into Gaza.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Kan",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "Qatar says 76 countries signed the Doha Declaration on protecting mediation in armed conflicts, pledging not to attack mediating states or their representatives",
+     "original_headline": "קטר הודיעה כי 76 מדינות חתמו על \"הצהרת דוחה להגנה על תיווך בסכסוכים חמושים\", ובה התחייבות לא לתקוף מדינות מתווכות או את נציגיהן",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVEttS1I0VEVuY2ZEVExIYWhvdDMwQ0xJeGU1aUtUQUNRZThBbUVLN2ZreDJsTzJOZk85UEFjS3VYZTZWYU9pR1lkSEpCS0h0VjZaSUgzOHFxSGpuOWFhU2MtczEzUWpkQ0xQd3RFVFo5MXhLb3M1c2I1RlowZllqbWlB?oc=5",
+     "published": "2026-12-04T20:53:40Z",
+     "summary": "Qatar announced broad international backing for a declaration committing signatories not to attack mediating states or their envoys.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Al-Sharaa: We hope Israel's next government will correct its predecessor's mistakes, mediation efforts underway",
+     "url": "https://www.ynetnews.com/article/00laardp2",
+     "published": "2026-12-05T12:41:52Z",
+     "summary": "Syria's president said he hopes a new Israeli government will change course and that mediation efforts are underway.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "National Review",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatar and the Iran War's Domestic Front",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUdYUldCS3JKZFRzWUxtQ3VQRUxQbWtsTjhlNXZIQjhVcFFvalppMlEweTBXRW94NndKeVhvMkI5THJKSlN6Qk9uSFJKZHF5OUhPUjA0VW5aWmxyVzFzMkhPeUtjalIwVjlMSDktNmd6U3ZySTl2TUZ1MnN4RHhhNjY3NA?oc=5",
+     "published": "2026-12-04T15:25:03Z",
+     "summary": "A National Review piece examines Qatar's position and domestic angle in the Iran war.",
+     "kind": "opinion",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Associated Press",
+     "region": "Wire",
+     "headline": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+     "url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
+     "published": "2026-12-05T12:23:00Z",
+     "context": "Reports on the MI6 chief's remarks, with the article tied to the Doha Forum in Qatar."
+    },
+    {
+     "outlet": "The Guardian",
+     "region": "UK",
+     "headline": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+     "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+     "published": "2026-12-05T11:58:00Z",
+     "context": "References Qatar in coverage of Iran, Hormuz and the stalled US-Iran talks."
+    },
+    {
+     "outlet": "The New York Times",
+     "region": "US",
+     "headline": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+     "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+     "published": "2026-12-05T13:03:12Z",
+     "context": "References Qatar in coverage of the MI6 chief's warning about linked conflicts including Iran."
+    },
+    {
+     "outlet": "Breitbart",
+     "region": "US",
+     "headline": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+     "url": "https://www.newsmax.com/world/globaltalk/saudi-houthis-f16-doha-forum-gaza-december-5-2026/2026/12/05/id/1278549/",
+     "published": "2026-12-05T12:28:12Z",
+     "context": "Roundup of Mideast news that includes the Doha Forum and Gaza."
+    }
+   ]
+  },
+  {
    "id": "2026-12-05-am",
    "runAt": "2026-12-04T23:28:01Z",
    "label": "Fri 4 Dec · Evening",
