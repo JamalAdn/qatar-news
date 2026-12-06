@@ -1,6 +1,65 @@
 {
  "editions": [
   {
+   "id": "2026-12-06-pm",
+   "runAt": "2026-12-06T13:55:00Z",
+   "label": "Sun 6 Dec · Afternoon",
+   "brief": "Qatar coverage was thin today, mostly echoes of the Doha Forum where Iran's foreign minister mixed defiance with an offer of dialogue. Israeli and Gulf-focused outlets framed the forum as a platform for Tehran's outreach to Gulf states, while US conservative outlets used the same remarks to question Iran's leadership and stressed that Gulf states, including Qatar and the UAE, are still mediating on Iran.",
+   "stories": [
+    {
+     "outlet": "i24NEWS",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Iran says it has opened talks with Gulf states on regional security",
+     "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-iran-says-it-has-opened-talks-with-gulf-states-on-regional-security",
+     "published": "2026-12-06T07:16:00Z",
+     "summary": "Iran's foreign minister said Tehran has begun discussions with Gulf countries on a new regional security arrangement, remarks made around the Doha Forum.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "Wire",
+     "lang": "en",
+     "headline": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
+     "published": "2026-12-05T19:22:00Z",
+     "summary": "Leaders gathered at the Doha Forum voiced frustration over the Iran war while Tehran described the conflict with the US as still volatile.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Iran's FM Abbas Araghchi mixes defiance with dialogue at Doha Forum",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-917269",
+     "published": "2026-12-06T05:45:00Z",
+     "summary": "The analysis says the Doha Forum let Iran's foreign minister pair hostile rhetoric with outreach to Saudi and regional officials, with Qatar credited alongside Pakistan for efforts toward a deal.",
+     "kind": "analysis",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Breitbart",
+     "region": "US",
+     "headline": "Iran's Foreign Minister Admits He Still Hasn't Met Supreme Leader — Insists Khamenei Is 'in Full Control'",
+     "url": "https://www.breitbart.com/politics/2026/12/06/irans-foreign-minister-admits-he-still-hasnt-met-supreme-leader-insists-khamenei-is-in-full-control/",
+     "published": "2026-12-06T11:23:56Z",
+     "context": "Araghchi's remarks were made at the Doha Forum in Qatar, which the article mentions only as the venue."
+    },
+    {
+     "outlet": "Breitbart",
+     "region": "US",
+     "headline": "CIA Chief Says Iran Will Lose All Oil Revenue by Year's End -- Reaffirms Trump 'Doesn't Need a Deal'",
+     "url": "https://www.breitbart.com/politics/2026/12/06/cia-chief-says-iran-will-lose-all-oil-revenue-by-years-end-reaffirms-trump-doesnt-need-a-deal/",
+     "published": "2026-12-06T12:47:14Z",
+     "context": "Notes that US officials met Qatari and UAE representatives as Gulf states continue mediating to restart talks with Iran."
+    }
+   ]
+  },
+  {
    "id": "2026-12-06-am",
    "runAt": "2026-12-05T22:50:00Z",
    "label": "Sat 5 Dec · Evening",
