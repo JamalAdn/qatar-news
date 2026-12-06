@@ -1,6 +1,65 @@
 {
  "editions": [
   {
+   "id": "2026-12-07-am",
+   "runAt": "2026-12-06T22:55:00Z",
+   "label": "Sun 6 Dec · Evening",
+   "brief": "Qatar featured mainly through the Doha Forum, where Qatar's prime minister described Doha's engagement with Hamas as key to shaping the Gaza plan and Iran's foreign minister said Tehran had opened security talks with Gulf states. Israeli outlets such as Ynet and the Jerusalem Post stressed Qatar's links to Hamas and Iran's mix of defiance and outreach, while US and UK outlets mostly covered Qatar in the wider context of Gulf mediation over Iran.",
+   "stories": [
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatar's Prime Minister: We helped shape Gaza plan thanks to our engagement with Hamas",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00VXJWQW55cGtlellxeWtFQUFEUEVyRGI2M2dCeTFEb01aR0xVQ3lzdFJmOEZiZC0xLUlNY2xUTDN1eUMzdi1udS0ySnlGSFNOcDV5bA?oc=5",
+     "published": "2026-12-06T14:17:44Z",
+     "summary": "Qatar's prime minister said Doha's contacts with Hamas allowed it to help shape the plan for Gaza.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "i24NEWS",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Iran Says It Has Opened Talks With Gulf States On Regional Security",
+     "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-iran-says-it-has-opened-talks-with-gulf-states-on-regional-security",
+     "published": "2026-12-06T07:16:00Z",
+     "summary": "Iran's foreign minister said at the Doha Forum that Tehran has begun talks with Gulf states on a new regional security framework, without naming the countries.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Iran's FM Abbas Araghchi mixes defiance with dialogue at Doha Forum",
+     "url": "http://www.jpost.com/middle-east/iran-news/article-917269",
+     "published": "2026-12-06T11:44:12Z",
+     "summary": "The analysis says Araghchi paired hardline rhetoric and nuclear warnings with outreach to Gulf states during his Doha Forum appearance.",
+     "kind": "analysis",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "The Guardian",
+     "region": "UK",
+     "headline": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+     "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+     "published": "2026-12-06T20:19:00Z",
+     "context": "Covers Gulf mediators' message to US Democrats on Iran pressure; the piece's specific references to Qatar could not be confirmed."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "Wire",
+     "headline": "Iran-US war: Trump and Qatar",
+     "url": "https://apnews.com/article/iran-us-war-trump-qatar-c38770b168faf5e094e96c1e1e212cff",
+     "published": "2026-12-06T19:33:09Z",
+     "context": "References Qatar in coverage of the Iran-US war and Trump."
+    }
+   ]
+  },
+  {
    "id": "2026-12-06-pm",
    "runAt": "2026-12-06T13:55:00Z",
    "label": "Sun 6 Dec · Afternoon",
