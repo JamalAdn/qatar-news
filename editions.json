@@ -1,6 +1,76 @@
 {
  "editions": [
   {
+   "id": "2026-12-07-pm",
+   "runAt": "2026-12-07T16:10:00Z",
+   "label": "Mon 7 Dec · Evening",
+   "brief": "Coverage centered on the Doha Forum, where Qatar's prime minister said mediation had made progress toward a US-Iran agreement but warned escalation could derail it. Israeli outlets framed the forum around life after Netanyahu and the rising Emirati role, while US outlets focused on Qatar's LNG infrastructure and its lobbying in Washington.",
+   "stories": [
+    {
+     "outlet": "i24NEWS",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Iran: Qatar cites significant progress in Washington-Tehran negotiations",
+     "url": "https://www.i24news.tv/fr/actu/international/artc-iran-le-qatar-evoque-des-avancees-significatives-dans-les-negociations-entre-washington-et-teheran",
+     "published": "2026-12-06T21:32:00Z",
+     "summary": "Qatar's prime minister said at the close of the Doha Forum that recent mediation progress could underpin a final US-Iran agreement, while warning that escalation could derail it.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Arab, Iranian leaders weigh post-Netanyahu Middle East at Doha Forum",
+     "url": "https://www.jpost.com/middle-east/article-917407",
+     "published": "2026-12-06T18:58:00Z",
+     "summary": "At the Qatari-hosted Doha Forum, Gulf and Iranian officials discussed how a possible end to Netanyahu's tenure could affect Gaza and the region.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "lang": "en",
+     "headline": "How SatVu Satellites Monitor Qatar's Ras Laffan LNG Facility",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/how-satvu-satellites-monitor-qatar-s-ras-laffan-lng-facility",
+     "published": "2026-12-07T04:18:00Z",
+     "summary": "A newsletter looks at how a UK startup uses satellite imagery to track activity at Qatar's Ras Laffan LNG complex.",
+     "kind": "analysis",
+     "major": false
+    },
+    {
+     "outlet": "The Washington Free Beacon",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatari Lobbyists Shower Politicians Like Abdul El-Sayed With 'Personal' Donations While Meeting With Them on Behalf of Hamas-Friendly Gulf State",
+     "url": "https://freebeacon.com/democrats/qatari-lobbyists-shower-politicians-like-abdul-el-sayed-with-personal-donations-while-meeting-with-them-on-behalf-of-hamas-friendly-gulf-state/",
+     "published": "2026-12-07T10:03:29Z",
+     "summary": "The outlet reports that lobbyists working for Qatar made personal donations to US politicians they also met on Qatar's behalf.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Most Gulf markets gain as traders weigh US-Iran talks against Saudi-Houthi clashes",
+     "url": "https://www.reuters.com/world/middle-east/gulf-markets-mixed-amid-saudi-houthi-fighting-iran-us-diplomacy-hope",
+     "published": "2026-12-07T13:41:02Z",
+     "context": "References Qatar in coverage of Gulf stock markets and US-Iran diplomacy."
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "headline": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-",
+     "published": "2026-12-07T12:56:00Z",
+     "context": "References Qatar in coverage of oil markets and Gulf supply risks."
+    }
+   ]
+  },
+  {
    "id": "2026-12-07-am",
    "runAt": "2026-12-06T22:55:00Z",
    "label": "Sun 6 Dec · Evening",
