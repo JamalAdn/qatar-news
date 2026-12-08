@@ -1,6 +1,109 @@
 {
  "editions": [
   {
+   "id": "2026-12-08-am",
+   "runAt": "2026-12-08T05:21:12Z",
+   "label": "Tue 8 Dec · Morning",
+   "brief": "Coverage centered on an attack on a Qatari LNG tanker in the Strait of Hormuz and on the aftermath of the Doha Forum. US outlets focused on Laura Ingraham's interview with Qatar's prime minister and on critical commentary about Qatar's influence, while Israeli outlets looked at Gulf diplomacy after the forum and at Doha's small Jewish community.",
+   "stories": [
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack",
+     "published": "2026-12-08T02:40:00Z",
+     "summary": "A Qatari liquefied natural gas tanker caught fire in the Strait of Hormuz after an attack, according to Bloomberg.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatar's Jewish community holds its first public Hanukkah candle lighting in Doha",
+     "url": "https://www.jpost.com/diaspora/article-917459",
+     "published": "2026-12-08T03:30:07Z",
+     "summary": "Doha's small Jewish community marked Hanukkah with its first public candle lighting in Qatar.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "UAE diplomatic influence rises as Doha Forum leaders look beyond Benjamin Netanyahu",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yR2s0NnBwOEhNMXozOTY1bE9QRVFuZ05ybnNIaU1aa3JCSGJSTUxpNGZFNGRueFdvQWVJc0tFb0NnWS1DMm1PbWI5VnFJcFBIT1lGeENzS1R4YWtO?oc=5",
+     "published": "2026-12-07T14:58:09Z",
+     "summary": "The report links the Doha Forum to a shift in Gulf diplomatic weight toward the UAE and a lookahead past Netanyahu.",
+     "kind": "analysis",
+     "major": false
+    },
+    {
+     "outlet": "The Daily Caller",
+     "region": "US",
+     "lang": "en",
+     "headline": "Backlash Over Laura Ingraham's 'Missing' Cross Necklace Is A Big Nothingburger, Spokesperson Says",
+     "url": "https://dailycaller.com/2026/12/07/laura-ingraham-doha-forum-qatar-cross-necklace-laura-loomer",
+     "published": "2026-12-08T00:21:00Z",
+     "summary": "Laura Ingraham's spokesperson dismissed criticism over her jewelry at the Doha Forum in Qatar.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Newsmax",
+     "region": "US",
+     "lang": "en",
+     "headline": "Ingraham Embarrasses US with 'No Limits' Interview of Qatar's PM",
+     "url": "https://www.newsmax.com/profjeffreylax/barak-carlson-hamas/2026/12/07/id/1278739/",
+     "published": "2026-12-07T21:28:17Z",
+     "summary": "A Newsmax commentary criticizes Laura Ingraham's interview with Qatar's prime minister.",
+     "kind": "opinion",
+     "major": false
+    },
+    {
+     "outlet": "The Free Press",
+     "region": "US",
+     "lang": "en",
+     "headline": "Douglas Murray: Welcome to Qatar. Leave Your Principles at the Door.",
+     "url": "https://www.thefp.com/p/douglas-murray-welcome-to-qatar-leave",
+     "published": "2026-12-08T03:42:48Z",
+     "summary": "Douglas Murray offers a critical account of attending an event in Qatar and what it asks of its guests.",
+     "kind": "opinion",
+     "major": false
+    },
+    {
+     "outlet": "JNS",
+     "region": "US",
+     "lang": "en",
+     "headline": "Huckabee: 'How many Christians or Jews elected to help run Qatar?'",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHhmOERneVpMN0JYUVNOekJnZkFRQzNDU2sxMnVlbzR6aUpFbWlPY1ZYcmgtaU9HZXhMRXN6X0paTmZmajc2M0U2MmlobC1idXhpa0FDZ1hBREEzekNoRDhLcTlIcExIWGpLZkZXT3ctS2dRSWRrUktwQ1N2MmhSZFVIRlY3RzU2MW85N1pLWEZQLXU5YnB1YmRKM2tmOU5h?oc=5",
+     "published": "2026-12-07T16:13:48Z",
+     "summary": "US ambassador Mike Huckabee questions Qatar's treatment of religious minorities in the context of its political system.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Breitbart",
+     "region": "US",
+     "headline": "JD Vance: 'Major Combat Operations' Against Iran Not Justified, Trump Retains Military Options",
+     "url": "https://www.breitbart.com/politics/2026/12/07/jd-vance-major-combat-operations-against-iran-not-justified-trump-retains-military-options/",
+     "published": "2026-12-08T04:27:24Z",
+     "context": "Mentions Qatar as one of the Gulf partners Vice President Vance met on Thursday alongside UAE officials."
+    },
+    {
+     "outlet": "The Free Press",
+     "region": "US",
+     "headline": "How Foreign Adversaries Use Tucker Carlson to Advance Their Agendas",
+     "url": "https://www.thefp.com/p/tucker-carlson-national-security-council-report",
+     "published": "2026-12-07T23:17:10Z",
+     "context": "Cites a National Security Council report naming Qatar among four countries accused of rebroadcasting US commentators who oppose military action."
+    }
+   ]
+  },
+  {
    "id": "2026-12-07-pm",
    "runAt": "2026-12-07T16:10:00Z",
    "label": "Mon 7 Dec · Evening",
