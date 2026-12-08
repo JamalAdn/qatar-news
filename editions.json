@@ -1,6 +1,124 @@
 {
  "editions": [
   {
+   "id": "2026-12-08-pm",
+   "runAt": "2026-12-08T15:51:04Z",
+   "label": "Tue 8 Dec · Evening",
+   "brief": "Coverage centered on Iran's reported attack on a Qatari LNG tanker in the Strait of Hormuz, with Doha publicly blaming Tehran and condemning the strike. Israeli outlets also noted the first public Hanukkah lighting in Qatar, while US coverage included commentary from The Free Press on Qatar's influence in Washington. US outlets leaned toward the energy and shipping risks, and Israeli outlets toward the diplomatic and community angles.",
+   "stories": [
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
+     "url": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b",
+     "published": "2026-12-08T14:05:00Z",
+     "summary": "Qatar accused Iran of attacking one of its LNG tankers, while shipping risks across the Gulf continued to rise.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Maariv",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "Iran attacked a Qatari gas tanker in the Strait of Hormuz; Doha condemned it",
+     "original_headline": "איראן תקפה מיכלית גז קטארית במצר הורמוז - בדוחא גינו",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZWkFMN3RzcHJORm96N0RzdDVVR2xzcTg4UVhvek05eURWTVg3NmZiWnVvQi1tS2Fzenk0bEdfbUFIemlrQmNmMTdscERZTTJleEo1R0ZLUHlORnhkUTRBdTN2YVQ?oc=5",
+     "published": "2026-12-08T07:56:45Z",
+     "summary": "Maariv reported that Iran struck a Qatari gas tanker in the Strait of Hormuz and that Doha condemned the attack.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatar lashes Iran for attack on LNG tanker",
+     "url": "https://www.timesofisrael.com/liveblog_entry/qatar-lashes-iran-for-attack-on-lng-tanker/",
+     "published": "2026-12-08T00:49:00Z",
+     "summary": "Qatar sharply criticized Iran over the attack on its LNG tanker, according to the Times of Israel live blog.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatar's Jewish community holds its first public Hanukkah lighting",
+     "url": "https://www.timesofisrael.com/qatars-jewish-community-holds-its-first-public-hanukkah-lighting/",
+     "published": "2026-12-08T07:06:46Z",
+     "summary": "Qatar's Jewish community held its first public Hanukkah candle lighting.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "Hanukkah candles lit for the first time at a public celebration in Qatar",
+     "original_headline": "נרות חנוכה הודלקו בפעם הראשונה בחגיגה ציבורית בקטאר",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2bldscXU3YmFLa0NueE5jQ01Ic0JNemR4T0k3NjdWcWl1ckVXRUVKb0ZkNDdVNE1mUFRBTi11TFBESEtBd0pNNGliRk9TaFk0MUJZcDJhdXlGbE9CUVE?oc=5",
+     "published": "2026-12-08T12:06:11Z",
+     "summary": "Ynet reported on the first public Hanukkah candle lighting held in Qatar.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Free Press",
+     "region": "US",
+     "lang": "en",
+     "headline": "The First Millennial President? Douglas Murray on Whose Silence Qatar Can Buy",
+     "url": "https://www.thefp.com/p/the-first-millennial-president-douglas",
+     "published": "2026-12-08T11:08:03Z",
+     "summary": "The Free Press features Douglas Murray discussing Qatar's influence and whose silence it can buy.",
+     "kind": "opinion",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "headline": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas",
+     "published": "2026-12-08T14:17:41Z",
+     "context": "Covers rising attacks near Hormuz and the pressure on Gulf oil and gas, the region where Qatar's LNG exports are exposed."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "headline": "Shipping Slipping as Missiles Multiply",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/iranian-attacks-target-tankers-and-shuttles-in-gulf",
+     "published": "2026-12-08T14:46:34Z",
+     "context": "References Gulf shipping attacks in a newsletter on tanker and shuttle strikes, in the same coverage as the Qatari LNG tanker incident."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "headline": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
+     "published": "2026-12-08T14:05:07Z",
+     "context": "References tanker attacks in the Gulf in oil market coverage, amid reports of the Qatari LNG tanker attack."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Most Gulf stocks in red on Saudi-Houthi clashes, Hormuz disruptions",
+     "url": "https://www.reuters.com/world/middle-east/major-gulf-stocks-subdued-saudi-houthi-clashes-hormuz-disruptions-weigh-2026-12-08/",
+     "published": "2026-12-08T13:26:30Z",
+     "context": "Reports on Gulf stock markets reacting to Hormuz disruptions, which include Qatar's market."
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "headline": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac",
+     "published": "2026-12-08T14:12:00Z",
+     "context": "References Middle East shipping risks in oil market coverage, the backdrop to the attack on a Qatari LNG tanker."
+    }
+   ]
+  },
+  {
    "id": "2026-12-08-am",
    "runAt": "2026-12-08T05:21:12Z",
    "label": "Tue 8 Dec · Morning",
