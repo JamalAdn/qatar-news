@@ -1,6 +1,59 @@
 {
  "editions": [
   {
+   "id": "2026-12-09-am",
+   "runAt": "2026-12-09T02:05:00Z",
+   "label": "Wed 9 Dec · Morning",
+   "brief": "Coverage followed the fallout from the attack on a Qatari LNG tanker near Hormuz, with US outlets focusing on risks to Gulf energy shipping and markets. Bloomberg also looked at Iran's diplomatic presence at the Doha Forum. Israeli coverage stayed on the community angle, with Ynet reporting on Qatar's first public Hanukkah lighting.",
+   "stories": [
+    {
+     "outlet": "The New York Times",
+     "region": "US",
+     "lang": "en",
+     "headline": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+     "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+     "published": "2026-12-08T17:06:06Z",
+     "summary": "The attack on a Qatari LNG tanker has heightened concern about the safety of energy shipping and supplies through the Gulf.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "lang": "en",
+     "headline": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas",
+     "published": "2026-12-08T14:17:41Z",
+     "summary": "Attacks beyond the Strait of Hormuz are adding pressure on Gulf oil and gas flows, including Qatari LNG.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "lang": "en",
+     "headline": "Iran Fills US Void at Doha Forum With a Show of Gulf Diplomacy",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGM2R0FTbWNWcF9YbW85TEJiY28yNjhBZF9mZFNsMFBxa2JrOHlhd0JCM05LZ2Z4Nm1VRHk1Y0dsbWxQb1Y0VG9lWkpxRkpWc0ZpTENOWVJ4ZXRtbUpqN1VSeWoyanowdzJjb284cUZVQ3VNV2FURFpHMklKaURMOWdOczNzUnhjamFhU1hrV3pFYmhYNDZlSVhzTTBxUDNTT3pvYWJBWUlscEdIU09WbHBGMA?oc=5",
+     "published": "2026-12-08T20:02:48Z",
+     "summary": "Iran used the Doha Forum to project regional diplomacy while Washington was less visible at the Qatar-hosted gathering.",
+     "kind": "analysis",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatar's Jewish community holds first public Hanukkah lighting, wins approval for permanent center",
+     "url": "https://www.ynetnews.com/jewish-world/article/sjpy4jbx7x",
+     "published": "2026-12-08T18:11:00Z",
+     "summary": "Qatar's small Jewish community held its first public Hanukkah lighting and received approval for a permanent community center.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": []
+  },
+  {
    "id": "2026-12-08-pm",
    "runAt": "2026-12-08T15:51:04Z",
    "label": "Tue 8 Dec · Evening",
