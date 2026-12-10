@@ -1,6 +1,46 @@
 {
  "editions": [
   {
+   "id": "2026-12-10-pm",
+   "runAt": "2026-12-10T20:10:00Z",
+   "label": "Thu 10 Dec · Evening",
+   "brief": "Qatar coverage was modest this evening. The Economist asked whether Qatar's soft power is fading as the regional war strains its finances and standing, and CNN reported on its first Middle East event held in Doha. Separately, a Free Press report on a US National Security Council study named Qatar among states amplifying content from American podcasters, the kind of criticism that right-leaning US and Israeli outlets continue to press, while UK and wire coverage is more analytical.",
+   "stories": [
+    {
+     "outlet": "The Economist",
+     "region": "UK",
+     "lang": "en",
+     "headline": "Is Qatar's soft power going soft?",
+     "url": "https://www.economist.com/middle-east-and-africa/2026/12/10/is-qatars-soft-power-going-soft",
+     "published": "2026-12-10T06:07:00Z",
+     "summary": "The piece examines whether Qatar's influence as a mediator and global brand is weakening amid the regional war and pressure on its finances.",
+     "kind": "analysis",
+     "major": false
+    },
+    {
+     "outlet": "CNN",
+     "region": "US",
+     "lang": "en",
+     "headline": "Global Perspectives: In Doha, the highlights from CNN's inaugural Middle East event",
+     "url": "https://www.cnn.com/pressroom/2026/12/10/global-perspectives-in-doha-the-highlights-from-cnns-inaugural-middle-east-event",
+     "published": "2026-12-10T16:42:27Z",
+     "summary": "CNN published highlights from its first Middle East event, which it held in Doha.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "The Free Press",
+     "region": "US",
+     "headline": "How Foreign Adversaries Use Tucker Carlson to Advance Their Agendas",
+     "url": "https://www.thefp.com/p/tucker-carlson-national-security-council-report",
+     "published": "2026-12-10T17:31:14Z",
+     "context": "Cites a National Security Council report saying Russia, Iran, China and Qatar built a system for repackaging content from American podcasters who oppose US military action."
+    }
+   ]
+  },
+  {
    "id": "2026-12-10-am",
    "runAt": "2026-12-10T06:25:00Z",
    "label": "Thu 10 Dec · Morning",
