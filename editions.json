@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "id": "2026-12-12-am",
+   "runAt": "2026-12-11T21:20:00Z",
+   "label": "Fri 11 Dec · Evening",
+   "brief": "Coverage centred on Qatar was quiet this period. Qatar appeared mostly in the background of wider reporting on the Iran war, Gulf energy flows and the Gaza plan under Israel's new government, with no major new Qatar-specific development from US or Israeli outlets.",
+   "stories": [],
+   "mentions": []
+  },
+  {
    "id": "2026-12-11-am",
    "runAt": "2026-12-11T08:15:00Z",
    "label": "Fri 11 Dec · Morning",
