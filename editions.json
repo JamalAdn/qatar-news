@@ -1,6 +1,23 @@
 {
  "editions": [
   {
+   "id": "2026-12-11-am",
+   "runAt": "2026-12-11T08:15:00Z",
+   "label": "Fri 11 Dec · Morning",
+   "brief": "Coverage of Qatar was quiet this morning after a heavy run of reporting on the attack on a Qatari LNG tanker and Doha's blame of Iran. Qatar appeared mainly as part of wider stories on Gulf shipping risks and oil flows through Hormuz.",
+   "stories": [],
+   "mentions": [
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "headline": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says",
+     "published": "2026-12-11T00:58:00Z",
+     "context": "Covers Gulf energy exports and Iranian tanker attacks, the same shipping risks behind the recent Qatari LNG tanker incident."
+    }
+   ]
+  },
+  {
    "id": "2026-12-10-pm",
    "runAt": "2026-12-10T20:10:00Z",
    "label": "Thu 10 Dec · Evening",
