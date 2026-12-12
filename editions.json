@@ -1,6 +1,23 @@
 {
  "editions": [
   {
+   "id": "2026-12-12-pm",
+   "runAt": "2026-12-12T20:05:00Z",
+   "label": "Sat 12 Dec · Evening",
+   "brief": "Qatar coverage was quiet this period, with no new dedicated stories from the tracked outlets. US and Israeli coverage centred on Israel's new Eisenkot government, the Iran war and its health and energy fallout, and Gaza planning, with Qatar mostly in the background.",
+   "stories": [],
+   "mentions": [
+    {
+     "outlet": "Fox News",
+     "region": "US",
+     "headline": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
+     "url": "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances",
+     "published": "2026-12-12T15:00:33Z",
+     "context": "Refers to the Doha Forum, which a former US official recently attended, in coverage of Israel's regional diplomacy."
+    }
+   ]
+  },
+  {
    "id": "2026-12-12-am",
    "runAt": "2026-12-12T08:30:00Z",
    "label": "Sat 12 Dec · Morning",
