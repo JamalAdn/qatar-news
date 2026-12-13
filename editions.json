@@ -1,6 +1,26 @@
 {
  "editions": [
   {
+   "id": "2026-12-13-am",
+   "runAt": "2026-12-13T06:36:23Z",
+   "label": "Sun 13 Dec · Morning",
+   "brief": "Qatar coverage was light overnight. The one notable piece was a US opinion column criticising Western figures who attended the Doha Forum without raising Qatar's human rights record. Israeli outlets focused on Israel's diplomatic reset and Gaza plan diplomacy, with Qatar largely in the background.",
+   "stories": [
+    {
+     "outlet": "The Free Press",
+     "region": "US",
+     "lang": "en",
+     "headline": "Douglas Murray: Welcome to Qatar. Leave Your Principles at the Door.",
+     "url": "https://www.thefp.com/p/douglas-murray-welcome-to-qatar-leave",
+     "published": "2026-12-12T08:16:57Z",
+     "summary": "Murray criticises Western commentators who travelled to the Doha Forum without confronting the host state over its human rights record.",
+     "kind": "opinion",
+     "major": false
+    }
+   ],
+   "mentions": []
+  },
+  {
    "id": "2026-12-12-pm",
    "runAt": "2026-12-12T20:05:00Z",
    "label": "Sat 12 Dec · Evening",
