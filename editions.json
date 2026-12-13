@@ -1,6 +1,62 @@
 {
  "editions": [
   {
+   "id": "2026-12-13-pm",
+   "runAt": "2026-12-13T19:26:30Z",
+   "label": "Sun 13 Dec · Evening",
+   "brief": "Qatar coverage was light on Sunday and centred on Doha's relationship with Hamas and its influence in Gaza. Israeli and pro-Israel outlets ran critical analysis and opinion on Qatari media reach and the hosting of Hamas leaders, while the US and UK pieces that touched on Qatar did so in wider coverage of Iran, Saudi Arabia and energy.",
+   "stories": [
+    {
+     "outlet": "JNS",
+     "region": "US",
+     "lang": "en",
+     "headline": "How Qatar uses its media to protect its influence in Gaza",
+     "url": "https://www.jns.org/analysis/how-qatar-uses-its-media-to-protect-its-influence-in-gaza",
+     "published": "2026-12-13T13:51:28Z",
+     "summary": "The analysis argues that Qatar pursues influence in Gaza through aid, education, media and fundraising, and reacts strongly to criticism of those efforts.",
+     "kind": "analysis",
+     "major": false
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatar hosts Hamas leaders while accusing its critics of serving foreign interests",
+     "url": "https://www.jpost.com/opinion/article-917746",
+     "published": "2026-12-13T09:35:00Z",
+     "summary": "The author contends that Qatar's defence against its critics is hollow because it hosts Hamas's political leadership and restricts speech and women's rights at home.",
+     "kind": "opinion",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Axios",
+     "region": "US",
+     "headline": "Scoop: Saudi defense minister to meet Trump, urge deescalation in Iran",
+     "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+     "published": "2026-12-13T16:01:32Z",
+     "context": "References Qatar in coverage of Gulf diplomacy over Iran."
+    },
+    {
+     "outlet": "Axios",
+     "region": "US",
+     "headline": "Trump to meet Israel's Gadi Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+     "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
+     "published": "2026-12-13T18:39:06Z",
+     "context": "References Qatar in coverage of Iran tensions and Israeli politics."
+    },
+    {
+     "outlet": "Politico",
+     "region": "US",
+     "headline": "Trump wants to sell the G20 on US energy. His own moves have made that harder.",
+     "url": "https://www.politico.com/news/2026/12/13/trump-g20-energy-01208403",
+     "published": "2026-12-13T15:00:00Z",
+     "context": "References Qatar in coverage of global energy and LNG markets."
+    }
+   ]
+  },
+  {
    "id": "2026-12-13-am",
    "runAt": "2026-12-13T06:36:23Z",
    "label": "Sun 13 Dec · Morning",
