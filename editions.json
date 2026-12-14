@@ -1,6 +1,119 @@
 {
  "editions": [
   {
+   "id": "2026-12-15-am",
+   "runAt": "2026-12-14T21:28:14Z",
+   "label": "Mon 14 Dec · Evening",
+   "brief": "Coverage centered on Qatar's energy role and the Gulf security crisis. Reports said QatarEnergy will cut 2027 LNG supply to India's Petronet by a third while telling other buyers that flows will rise, and Qatar condemned an Iranian drone attack on Kuwait. Israeli outlets focused on how Israel's new October 7 inquiry treats Qatar's involvement, while US outlets stressed energy and Iran policy.",
+   "stories": [
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatar condemns Iranian drone attack on Kuwait as 'dangerous escalation'",
+     "url": "https://www.timesofisrael.com/liveblog_entry/qatar-condemns-iranian-drone-attack-on-kuwait-as-dangerous-escalation/",
+     "published": "2026-12-14T12:49:10Z",
+     "summary": "Qatar's foreign ministry denounced the latest Iranian drone strike on Kuwait and warned of regional escalation.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "lang": "en",
+     "headline": "QatarEnergy cuts 2027 LNG supply to top Indian buyer by a third",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHVvY3pqMDlxdWhKT3lSWkotYVVvY1NESlNKaGJtWDZOY1FiTi0yMzdlUGZPU095TE1VUEZaUHlxaFNHOHFzdm1mREdIQ3M4Q3M0RnpZcE8xOGpOQmZqSXVqNXJSWXlUVF9mNDZPMVF1S3dIbXlPNlFzZl8zeVlUalZSQzJhTGJ6UDc2S0tSOTB0ZndsSGdVa1JhTjFUVWd6OTF1eTQ2RW9jemdIdFhMcGlKMTg?oc=5",
+     "published": "2026-12-14T12:18:40Z",
+     "summary": "QatarEnergy told Petronet its 2027 contracted LNG volumes will be reduced by about one third.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "lang": "en",
+     "headline": "QatarEnergy to cut gas supply to Petronet by a third in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjhPOFNxTE1LYnF3cUV5YXNMSUhzWXcyTlVRZmlqZ19IMm9JY2JveG5oRTJZRDdfQXUtQzBVNTFObXZ2dTFkTmlkN0pNZzBnXzhlMGNOOU5HUW05UTB1MHVsWlZWVHU5aDlPU3N2ZjFXeGJWMmpjcHU0RkN2NkwyaVpLSWRLSEp2SHh4WnRDZnBzYUtCOXczaUNoSC1RSERPdHd3?oc=5",
+     "published": "2026-12-14T11:40:05Z",
+     "summary": "Reuters reports the same reduction in contracted 2027 deliveries to India's largest LNG importer.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "lang": "en",
+     "headline": "Qatar tells some Asian, European buyers that LNG flows will increase in 2027, sources say",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd25EZUlxX1c4amduRzNYX2Z5b3l0d2RqeFdkNmYxMnVxWDM4OTRDVDViVEtTYWJBaU04eGtQUFpIZjJTdDJYbXhoWnRiVWFaZDl3UmFuN0JFMGlrVmp6V3hkRFV5eEpyNzhOYWVXUE83ZU5makd5WlJGQXczenlXcWtLUlQ4d1A0Si1sTGRlQk8tVWFwOWVScXhKYzN5T3U5LTF1ejlxWnhHOWExcGZxY2psNVFEc3V4OUZvZTlVdXdqR211akVKLXR6c1l0ZzA?oc=5",
+     "published": "2026-12-14T12:00:38Z",
+     "summary": "Sources say Qatar has signaled to some buyers that its LNG deliveries should rise next year.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Eisenkot's cabinet narrows October 7 inquiry at last minute, excludes Qatar's involvement",
+     "url": "https://www.ynetnews.com/article/h1bir86gqx",
+     "published": "2026-12-14T12:27:24Z",
+     "summary": "The newly approved inquiry into October 7 was narrowed before the vote and will not examine Qatar's role.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Newsmax",
+     "region": "US",
+     "headline": "Trump Talks Iran Strikes, Abraham Accords as G20 Leaders Gather",
+     "url": "https://www.newsmax.com/us/trump-g20-miami/2026/12/14/id/1279512/",
+     "published": "2026-12-14T20:37:20Z",
+     "context": "References Qatar in coverage of Iran strikes and the Abraham Accords."
+    },
+    {
+     "outlet": "The Economist",
+     "region": "UK",
+     "headline": "Why Muhammad Bin Salman is nowhere to be seen",
+     "url": "https://www.economist.com/middle-east-and-africa/2026/12/14/why-muhammad-bin-salman-is-nowhere-to-be-seen",
+     "published": "2026-12-14T18:53:40Z",
+     "context": "References Qatar in coverage of Gulf politics and Saudi leadership."
+    },
+    {
+     "outlet": "Washington Examiner",
+     "region": "US",
+     "headline": "Trump, Eisenkot, and the missing endgame in Iran",
+     "url": "https://www.washingtonexaminer.com/op-eds/4833519/iran-regime-change-trump-eisenkot",
+     "published": "2026-12-14T18:42:59Z",
+     "context": "References Qatar in commentary on Iran policy and Israeli politics."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "Wire",
+     "headline": "What to know about Israel’s newly launched commission of inquiry into the Oct. 7 attack",
+     "url": "https://apnews.com/article/israel-hamas-attack-inquiry-eisenkot-netanyahu-7a0f024a2ada1678e6ef377da7ba849f",
+     "published": "2026-12-14T18:48:00Z",
+     "context": "References Qatar in coverage of Israel's October 7 inquiry."
+    },
+    {
+     "outlet": "The Guardian",
+     "region": "UK",
+     "headline": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+     "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+     "published": "2026-12-14T20:12:00Z",
+     "context": "References Qatar in coverage of Israel's October 7 inquiry."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Trump says US working on deal to send oil to China",
+     "url": "https://www.reuters.com/business/energy/trump-says-he-is-working-oil-deal-with-china-2026-12-14/",
+     "published": "2026-12-14T19:33:59Z",
+     "context": "References Qatar in coverage of oil markets and US-China energy dealings."
+    }
+   ]
+  },
+  {
    "id": "2026-12-14-am",
    "runAt": "2026-12-14T06:45:00Z",
    "label": "Mon 14 Dec · Morning",
@@ -9539,70 +9652,6 @@
      "major": false
     }
    ]
-  },
-  {
-   "brief": "Our first edition looks back over the past ten days. Gulf security dominated coverage: a tanker hit by projectiles off Qatar's north coast, US Patriot batteries sent to protect Gulf energy sites, and a US senator saying the Pentagon kept him out of Al Udeid. Israeli papers also covered the World Bank's forecast of a 4.3% contraction across Gulf economies this year.",
-   "label": "Launch · 1–11 Oct",
-   "runAt": "2026-10-11T04:12:00Z",
-   "stories": [
-    {
-     "dateOnly": true,
-     "headline": "Tanker off Qatar reports hits from multiple projectiles, says maritime agency",
-     "lang": "en",
-     "major": true,
-     "outlet": "The Times of Israel",
-     "published": "2026-10-07T09:00:00Z",
-     "region": "Israel",
-     "summary": "UKMTO reported a tanker struck by several projectiles north of Madinat ash Shamal, with casualties reported. Lead item on the Oct. 7 live blog.",
-     "url": "https://www.timesofisrael.com/liveblog-october-07-2026/"
-    },
-    {
-     "dateOnly": true,
-     "headline": "Middle East economy to shrink 2.1% in 2026, Gulf economies by 4.3%, World Bank forecasts",
-     "lang": "en",
-     "major": false,
-     "outlet": "The Jerusalem Post",
-     "published": "2026-10-08T09:00:00Z",
-     "region": "Israel",
-     "summary": "World Bank projects the Gulf's deepest contraction in years as the Iran war disrupts energy exports.",
-     "url": "https://www.jpost.com/middle-east/article-911069"
-    },
-    {
-     "dateOnly": true,
-     "headline": "RFK Jr. deletes post claiming Israel accusations stem from Qatar-funded Muslim Brotherhood campaign",
-     "lang": "en",
-     "major": false,
-     "outlet": "The Jerusalem Post",
-     "published": "2026-10-08T08:00:00Z",
-     "region": "Israel",
-     "summary": "The HHS secretary removed a social media post blaming criticism of Israel on a Qatar-funded campaign.",
-     "url": "https://www.jpost.com/international/article-910995"
-    },
-    {
-     "dateOnly": true,
-     "headline": "US Senator Murphy says Pentagon denied him access to US base in Qatar",
-     "lang": "en",
-     "major": true,
-     "outlet": "The Jerusalem Post (Reuters)",
-     "published": "2026-10-06T15:00:00Z",
-     "region": "Wire",
-     "summary": "Sen. Chris Murphy says the Pentagon refused him a visit to Al Udeid and a war briefing while he was in the region.",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-910845"
-    },
-    {
-     "dateOnly": true,
-     "headline": "US sends Patriot missile batteries to Saudi Arabia, Qatar to protect oil, gas facilities - report",
-     "lang": "en",
-     "major": true,
-     "outlet": "The Jerusalem Post",
-     "published": "2026-10-02T09:00:00Z",
-     "region": "Israel",
-     "summary": "Report says Washington is deploying additional Patriot batteries to shield Gulf energy infrastructure from Iranian strikes.",
-     "url": "https://www.jpost.com/middle-east/article-910394"
-    }
-   ],
-   "window": "2026-10-01 to 2026-10-11",
-   "id": "2026-10-11-launch"
   }
  ]
 }
