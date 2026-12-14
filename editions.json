@@ -1,6 +1,39 @@
 {
  "editions": [
   {
+   "id": "2026-12-14-am",
+   "runAt": "2026-12-14T06:45:00Z",
+   "label": "Mon 14 Dec · Morning",
+   "brief": "Qatar coverage was quiet overnight, with no new stories centered on Doha from the tracked outlets. Most Gulf attention went to Saudi Arabia, the Houthi attacks and the Iran standoff, where Qatar appears only as part of the regional picture. Coverage already published this week from US and Israeli outlets on Qatar's media and influence remains the main framing contrast.",
+   "stories": [],
+   "mentions": [
+    {
+     "outlet": "Axios",
+     "region": "US",
+     "headline": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
+     "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+     "published": "2026-12-14T01:51:00Z",
+     "context": "References Qatar in coverage of Gulf efforts to de-escalate tensions with Iran."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "headline": "Asia's Winter LNG Demand Drops in Rare Win for European Rivals",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/asia-s-winter-lng-demand-drops-in-rare-win-for-european-rivals",
+     "published": "2026-12-14T02:49:00Z",
+     "context": "References Qatar in coverage of global LNG supply and demand."
+    },
+    {
+     "outlet": "The Guardian",
+     "region": "UK",
+     "headline": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+     "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+     "published": "2026-12-14T05:00:00Z",
+     "context": "References Qatar in coverage of EU relations with Gulf states."
+    }
+   ]
+  },
+  {
    "id": "2026-12-13-pm",
    "runAt": "2026-12-13T19:26:30Z",
    "label": "Sun 13 Dec · Evening",
