@@ -1,6 +1,114 @@
 {
  "editions": [
   {
+   "id": "2026-12-15-pm",
+   "runAt": "2026-12-15T12:57:45Z",
+   "label": "Tue 15 Dec · Afternoon",
+   "brief": "Coverage focused on the Gulf shipping crisis and Qatar's energy sector. Bloomberg and Reuters reported an attack on a Qatari LNG tanker in the Strait of Hormuz, alongside signs that Qatar is restarting nearly all operable LNG units. Israeli outlets leaned toward Qatar's role in Hamas funding before October 7 and its influence in Syria, while US outlets stressed energy markets and the Doha Forum.",
+   "stories": [
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatari LNG Tanker Damaged After Attack in Strait of Hormuz",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/qatari-lng-tanker-damaged-after-attack-in-strait-hormuz",
+     "published": "2026-12-15T06:10:00Z",
+     "summary": "A Qatari LNG carrier was damaged in an attack in the Strait of Hormuz.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "lang": "en",
+     "headline": "LNG tanker hit in Strait of Hormuz, Iran says two tankers struck naval mines",
+     "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-strait-hormuz-iran-says-two-tankers-struck-naval-mines-2026-12-15/",
+     "published": "2026-12-15T09:33:45Z",
+     "summary": "An LNG tanker was hit in the Strait of Hormuz, while Iran said two tankers had struck naval mines.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatari gas transport company: Tanker attacked in Hormuz, environmental damage being assessed",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82Z2I0NFQ3SkpxbklWekVBZUJtTXhpVjNHeHpvWUktNjdLM25TWVBwbVZYWWNmejgwUTdQMENYWDhkX2NxSEx2bHlJeGlIYWU2Mmd4eQ?oc=5",
+     "published": "2026-12-15T06:01:12Z",
+     "summary": "Qatar's shipping company Nakilat said one of its tankers was attacked in Hormuz and that it is assessing possible environmental damage.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/qatar-appears-to-resume-nearly-all-operable-lng-production-units",
+     "published": "2026-12-15T07:38:00Z",
+     "summary": "Data suggest Qatar has restarted almost all of its LNG production units that can currently operate.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Netanyahu received warnings before October 7, knew Qatari funds reached Hamas, Ronen Bar claims",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uSGVrVjEtZXdfd2ZacHhCbmJ6dE5rUTNwOEIyWWF5QS13SkRvZWZBZ3NsLVdINkZUdzRwbXdoN2VhQklUczBDZTZPek94bi1ZOHVrOVB4MWlxSjc1?oc=5",
+     "published": "2026-12-15T07:02:09Z",
+     "summary": "Former Shin Bet chief Ronen Bar claims Netanyahu was warned before October 7 and knew Qatari money was reaching Hamas, an account Netanyahu has disputed.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Who's shaping Syria's next generation? Turkey, Qatar and the Brotherhood",
+     "url": "https://www.jpost.com/jerusalem-report/article-918241",
+     "published": "2026-12-15T01:37:00Z",
+     "summary": "The piece examines Turkish and Qatari influence and the role of the Muslim Brotherhood in shaping Syria's future.",
+     "kind": "analysis",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "CNN",
+     "region": "US",
+     "headline": "‘Scars’ from Gulf economic crisis will need time to heal, says UN under-secretary-general",
+     "url": "https://www.cnn.com/world/middleeast/gulf-economic-crisis-un-under-secretary-general-spc",
+     "published": "2026-12-15T10:37:07Z",
+     "context": "Coverage from the Doha Forum in Qatar, where a UN official discussed the Gulf economic crisis."
+    },
+    {
+     "outlet": "CNN",
+     "region": "US",
+     "headline": "Gulf leaders should prioritize resilience, says UN under-secretary-general",
+     "url": "https://www.cnn.com/2026/12/15/world/video/rania-al-mashat-doha-forum",
+     "published": "2026-12-15T10:22:15Z",
+     "context": "An interview recorded at the Doha Forum about resilience for Gulf leaders."
+    },
+    {
+     "outlet": "CNN",
+     "region": "US",
+     "headline": "Time to embrace ‘sovereign AI,’ says AI CEO",
+     "url": "https://www.cnn.com/world/middleeast/kai-fu-lee-ai-doha-forum-spc",
+     "published": "2026-12-15T10:40:25Z",
+     "context": "An interview with an AI executive at the Doha Forum in Qatar."
+    },
+    {
+     "outlet": "The New York Times",
+     "region": "US",
+     "headline": "Trump’s ally, an anti-Qatar bank, a Conservative minister: Three things we missed from the Man City judgment",
+     "url": "https://www.nytimes.com/athletic/7857151/2026/12/15/man-city-judgment-trump-edelman-fordham-agreement/",
+     "published": "2026-12-15T05:12:17Z",
+     "context": "Looks at a bank described as anti-Qatar among points from the Man City judgment."
+    }
+   ]
+  },
+  {
    "id": "2026-12-15-am",
    "runAt": "2026-12-14T21:28:14Z",
    "label": "Mon 14 Dec · Evening",
@@ -9631,24 +9739,6 @@
      "published": "2026-10-11T00:00:00Z",
      "dateOnly": true,
      "summary": "A Council for a Secure America report ranks nine states for possible normalization with Israel and judges Qatar unlikely to join soon because of its ties to Iran and the Muslim Brotherhood.",
-     "major": false
-    }
-   ]
-  },
-  {
-   "id": "2026-10-11-am",
-   "runAt": "2026-10-11T07:45:00Z",
-   "label": "Sun 11 Oct · Morning",
-   "brief": "Qatar coverage in this window was light. The one qualifying story, from an Israeli outlet, covered the Red Cross president's account of meeting Hamas's Ismail Haniyeh in Qatar to seek access to hostages in Gaza. No US outlets or wires with a confirmed timestamp in this window were found.",
-   "stories": [
-    {
-     "outlet": "The Jerusalem Post",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Red Cross chief says she tried to arrange Gaza hostage visits through talks with Hamas's Haniyeh",
-     "url": "https://www.jpost.com/middle-east/article-911238",
-     "published": "2026-10-10T18:12:00Z",
-     "summary": "The Red Cross president said in a New York Times interview that she met Ismail Haniyeh twice in Qatar to try to arrange visits to hostages in Gaza, and that the organization still has no access to them.",
      "major": false
     }
    ]
