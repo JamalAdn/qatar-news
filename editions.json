@@ -2,38 +2,60 @@
  "editions": [
   {
    "id": "2026-12-16-am",
-   "runAt": "2026-12-16T00:50:00Z",
+   "runAt": "2026-12-16T07:47:55Z",
    "label": "Wed 16 Dec · Morning",
-   "brief": "Qatar coverage overnight was thin and centered on the Gulf shipping crisis. Israeli outlet Ynet reported crew accounts of Iran's double strike on a gas tanker that had loaded cargo in Qatar, alongside damage to a Qatari-owned LNG carrier. US outlets tied the Hormuz attacks mainly to oil and LNG market effects.",
+   "brief": "Qatar coverage was light this morning. Haaretz reported on a pro-Qatar campaign linked to associates of Prime Minister Netanyahu that urged normalization with Israel, and the Jerusalem Post framed Qatar as a Muslim Brotherhood backer competing for influence in Syria. Wire and US coverage treated Qatar mainly through energy: Reuters noted Angola's approval of a QatarEnergy stake purchase and the strain on LNG supply.",
    "stories": [
     {
-     "outlet": "Ynet / Yedioth",
+     "outlet": "Haaretz",
      "region": "Israel",
      "lang": "en",
-     "headline": "'The heat melted the lifeboats': crew recount Iran's double strike on gas tanker",
-     "url": "https://www.ynetnews.com/article/hy5zu11bql",
-     "published": "2026-12-15T16:22:28Z",
-     "summary": "Crew of the Terra Gas, which was carrying propane and butane from Qatar to India, described two Iranian strikes, while the Qatari-owned LNG carrier Al-Hassara was also hit and Nakilat is assessing possible pollution.",
+     "headline": "'Join Abraham Accords': Pro-Qatar Campaign by Netanyahu Associates Pushed for Normalization With Israel",
+     "url": "https://www.haaretz.com/israel-news/security-aviation/2026-12-16/ty-article-magazine/.premium/pro-qatar-campaign-by-netanyahu-associates-pushed-for-normalization-with-israel/000001a2-3241-d4e3-a3a6-f36b79b80000",
+     "published": "2026-12-16T04:06:00Z",
+     "summary": "Haaretz reports on a campaign promoting Qatar that was run by people close to Netanyahu and that urged Qatar to join the Abraham Accords.",
      "kind": "news",
-     "major": true
+     "major": false
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "lang": "en",
+     "headline": "Angola approves QatarEnergy's acquisition of a 27.5% stake in Block 28",
+     "url": "https://www.reuters.com/it/economia/angola-approva-acquisizione-qatarenergy-di-quota-275-blocco-28-2026-12-15/",
+     "published": "2026-12-15T22:52:09Z",
+     "summary": "Angolan authorities approved QatarEnergy's purchase of a 27.5% interest in an offshore block, according to the Reuters headline.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Turkey, Qatar and the Muslim Brotherhood: The battle for Syria's future",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BeWtoUGQ5cU5yMnBkVnJ0MC1ZVHB3a1JxbjQ2MkhEQ09jTWd4TVJVSDQ4dkkzSThWX0psVmc0bWtsMkJRMzlkaDd1QzctcGdCUnljMGt6RFJrT3VTQ3JwNFZYaw?oc=5",
+     "published": "2026-12-15T14:02:43Z",
+     "summary": "The piece looks at Turkish and Qatari backing for Muslim Brotherhood-aligned forces in the contest over Syria's future.",
+     "kind": "opinion",
+     "major": false
     }
    ],
    "mentions": [
     {
-     "outlet": "The Wall Street Journal",
-     "region": "US",
-     "headline": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
-     "url": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3",
-     "published": "2026-12-15T23:05:41Z",
-     "context": "References Qatar in coverage of Iranian attacks on Gulf tankers; a tanker attacked twice reportedly loaded its cargo in Qatar."
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "War-driven LNG squeeze drives up Asian coal power even as China uses less",
+     "url": "https://www.reuters.com/business/energy/war-driven-lng-squeeze-drives-up-asian-coal-power-even-china-uses-less-2026-12-16/",
+     "published": "2026-12-16T06:48:43Z",
+     "context": "Covers the LNG supply squeeze from the Gulf war, which has hit Qatar's exports."
     },
     {
      "outlet": "Bloomberg",
      "region": "US",
      "headline": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
      "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
-     "published": "2026-12-15T23:01:19Z",
-     "context": "References Qatar in oil market coverage of Hormuz shipping flows."
+     "published": "2026-12-16T05:04:00Z",
+     "context": "References Qatar in oil and gas market coverage tied to shipping through the Strait of Hormuz."
     }
    ]
   },
