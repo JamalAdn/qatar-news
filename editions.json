@@ -1,6 +1,43 @@
 {
  "editions": [
   {
+   "id": "2026-12-16-am",
+   "runAt": "2026-12-16T00:50:00Z",
+   "label": "Wed 16 Dec · Morning",
+   "brief": "Qatar coverage overnight was thin and centered on the Gulf shipping crisis. Israeli outlet Ynet reported crew accounts of Iran's double strike on a gas tanker that had loaded cargo in Qatar, alongside damage to a Qatari-owned LNG carrier. US outlets tied the Hormuz attacks mainly to oil and LNG market effects.",
+   "stories": [
+    {
+     "outlet": "Ynet / Yedioth",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "'The heat melted the lifeboats': crew recount Iran's double strike on gas tanker",
+     "url": "https://www.ynetnews.com/article/hy5zu11bql",
+     "published": "2026-12-15T16:22:28Z",
+     "summary": "Crew of the Terra Gas, which was carrying propane and butane from Qatar to India, described two Iranian strikes, while the Qatari-owned LNG carrier Al-Hassara was also hit and Nakilat is assessing possible pollution.",
+     "kind": "news",
+     "major": true
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "headline": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
+     "url": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3",
+     "published": "2026-12-15T23:05:41Z",
+     "context": "References Qatar in coverage of Iranian attacks on Gulf tankers; a tanker attacked twice reportedly loaded its cargo in Qatar."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "headline": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
+     "published": "2026-12-15T23:01:19Z",
+     "context": "References Qatar in oil market coverage of Hormuz shipping flows."
+    }
+   ]
+  },
+  {
    "id": "2026-12-15-pm",
    "runAt": "2026-12-15T12:57:45Z",
    "label": "Tue 15 Dec · Afternoon",
@@ -9720,25 +9757,6 @@
      "published": "2026-10-12T06:00:00Z",
      "summary": "The column argues that Gulf gas exporters, Qatar's LNG sector among them, remain constrained by the Iran conflict and the risks around Hormuz.",
      "kind": "opinion",
-     "major": false
-    }
-   ]
-  },
-  {
-   "id": "2026-10-11-pm",
-   "runAt": "2026-10-11T19:45:00Z",
-   "label": "Sun 11 Oct · Evening",
-   "brief": "Only one tracked outlet story about Qatar could be confirmed in this window. The Jerusalem Post covered a think tank ranking of states most likely to join the Abraham Accords, in which Qatar was assessed as unlikely to normalize soon. No US outlet items were confirmed, so no difference in framing could be drawn.",
-   "stories": [
-    {
-     "outlet": "The Jerusalem Post",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Kuwait, Lebanon, Syria leading options for Abraham Accords expansion, CSA report assesses",
-     "url": "https://www.jpost.com/middle-east/abraham-accords/article-911306",
-     "published": "2026-10-11T00:00:00Z",
-     "dateOnly": true,
-     "summary": "A Council for a Secure America report ranks nine states for possible normalization with Israel and judges Qatar unlikely to join soon because of its ties to Iran and the Muslim Brotherhood.",
      "major": false
     }
    ]
