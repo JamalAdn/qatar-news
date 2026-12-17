@@ -2,9 +2,9 @@
  "editions": [
   {
    "id": "2026-12-17-am",
-   "runAt": "2026-12-16T23:15:00Z",
-   "label": "Wed 16 Dec · Late Evening",
-   "brief": "Qatar coverage was light late on Wednesday. Bloomberg reported that Qatar is seeking older LNG carriers to move more gas through the Strait of Hormuz, a sign of how the Iran conflict still shapes its energy exports. Otherwise Qatar appeared as background in US and wire reporting on Iran diplomacy and Israeli politics, with no clear difference in framing between US and Israeli outlets.",
+   "runAt": "2026-12-17T11:14:00Z",
+   "label": "Thu 17 Dec · Morning",
+   "brief": "Qatar coverage centred on the energy squeeze from the Hormuz crisis, with Bloomberg reporting Doha is seeking older LNG ships to lift exports, and on how Gulf states are positioning themselves amid the Iran conflict. Opinion was sharper in the US, where a Free Press column attacked Qatar over principles and money. Israeli outlets were quieter in this window after their heavier coverage of Qatari influence efforts the day before.",
    "stories": [
     {
      "outlet": "Bloomberg",
@@ -13,37 +13,34 @@
      "headline": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdzFZYkRoTGZYNEx6TjN5Y3VKN1VDTG5Vb2FoR3Z2eTFpRlE0S245WXVGOUtxZm5sUHNtdEE0cmk2QUV5RHpVZk1VdEVVS2dOQmNaYlNrWGxVZnVxN0ZhZGRNNFdFeGY4QWxsei1NRGZJUlVRalBBY09kSGlfMnQ5THM0YmJUbUJrbWVJVlhudkdXWVY1U3RpVE9mR041THY1YzVFRHo5NGhFZFdW?oc=5",
      "published": "2026-12-16T17:08:23Z",
-     "summary": "Qatar is looking to acquire older LNG tankers as it tries to increase gas shipments through the Strait of Hormuz.",
+     "summary": "Qatar is looking to add older LNG carriers to its fleet to raise gas shipments through the Strait of Hormuz.",
      "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Financial Times",
+     "region": "UK",
+     "lang": "en",
+     "headline": "Gulf states seek their own paths out of Iran crosshairs",
+     "url": "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1",
+     "published": "2026-12-17T05:25:57Z",
+     "summary": "Gulf states, Qatar among them, are pursuing separate strategies to reduce their exposure to the conflict with Iran.",
+     "kind": "analysis",
+     "major": false
+    },
+    {
+     "outlet": "The Free Press",
+     "region": "US",
+     "lang": "en",
+     "headline": "Douglas Murray: Welcome to Qatar. Leave Your Principles at the Door.",
+     "url": "https://www.thefp.com/p/douglas-murray-welcome-to-qatar-leave",
+     "published": "2026-12-16T23:49:25Z",
+     "summary": "A column by Douglas Murray criticising Qatar over free speech and money.",
+     "kind": "opinion",
      "major": false
     }
    ],
-   "mentions": [
-    {
-     "outlet": "Axios",
-     "region": "US",
-     "headline": "Accused fraudster used as conduit to Iran met with Vance and Bessent",
-     "url": "https://www.axios.com/2026/12/16/iran-srivastava-negotiations-vance-bessent-trump",
-     "published": "2026-12-16T23:04:36Z",
-     "context": "References Qatar in coverage of the US-Iran talks."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "headline": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
-     "url": "https://www.reuters.com/world/us/democrat-warner-says-he-will-investigate-counterintelligence-threats-tied-2026-12-16/",
-     "published": "2026-12-16T22:09:14Z",
-     "context": "References Qatar in coverage of US envoys and Gulf-linked dealings."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "Wire",
-     "headline": "Israel says one of its artillery shells mistakenly hit a UN facility, and other Mideast news",
-     "url": "https://apnews.com/article/iran-houthi-hormuz-saudi-december-16-2026-2b4e04d7bce759427ffc5a71d3d3d979",
-     "published": "2026-12-16T19:28:00Z",
-     "context": "References Qatar in regional coverage of Iran, Hormuz and Mideast developments."
-    }
-   ]
+   "mentions": []
   },
   {
    "id": "2026-12-16-pm",
