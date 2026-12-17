@@ -1,6 +1,84 @@
 {
  "editions": [
   {
+   "id": "2026-12-17-pm",
+   "runAt": "2026-12-17T20:44:00Z",
+   "label": "Thu 17 Dec · Evening",
+   "brief": "Qatar coverage centred on its commercial and cultural reach: the NBA announced plans for games in Doha with Qatari investment backing, and an Israeli business paper reported a denial of any Qatari role in the bid for shipping company ZIM. A Jerusalem Post piece looked at Qatar's push for an online child safety alliance. Israeli outlets framed Qatari money with suspicion, while US coverage treated the NBA deal as a business story.",
+   "stories": [
+    {
+     "outlet": "Globes",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "'There's no Qatari involvement, period'",
+     "url": "https://en.globes.co.il/en/article-theres-no-qatari-involvement-period-1001568094",
+     "published": "2026-12-17T18:31:07Z",
+     "summary": "FIMI chief Ishay Davidi denied any Qatari role in the revised bid for shipping firm ZIM, responding to concerns over the Qatar Investment Authority stake in rival bidder Hapag-Lloyd.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "lang": "en",
+     "headline": "NBA plans first-ever games in Doha",
+     "url": "https://www.reuters.com/sports/nba-plans-first-ever-games-doha-2026-12-17/",
+     "published": "2026-12-17T18:24:49Z",
+     "summary": "The NBA announced plans to play its first games in Doha, tying the league to Qatar as it expands overseas.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The New York Times",
+     "region": "US",
+     "lang": "en",
+     "headline": "NBA, Qatar investment fund announce plans for preseason game amid NBA Europe negotiations",
+     "url": "https://www.nytimes.com/athletic/7870289/2026/12/17/nba-qatar-preseason-game-europe-league/",
+     "published": "2026-12-17T17:55:31Z",
+     "summary": "The NBA and Qatar's sovereign investment fund unveiled a preseason game in Doha while the league negotiates over a European league.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Behind closed doors in Doha, Qatar takes on big tech over child safety",
+     "url": "https://www.jpost.com/middle-east/article-918545",
+     "published": "2026-12-17T06:33:00Z",
+     "summary": "At a closed roundtable on the sidelines of the Doha Forum, Qatar Foundation's Sheikha Hind bint Hamad Al Thani urged a global alliance on online child safety built around a \"familist\" approach.",
+     "kind": "analysis",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Trump's Board of Peace signs Egypt deal to train new Gaza police force",
+     "url": "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/",
+     "published": "2026-12-17T20:04:47Z",
+     "context": "References Qatar in coverage of the Board of Peace and Gaza arrangements."
+    },
+    {
+     "outlet": "Financial Times",
+     "region": "UK",
+     "headline": "Why Trump's Board of Peace will fail in Gaza",
+     "url": "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e",
+     "published": "2026-12-17T17:54:50Z",
+     "context": "References Qatar in coverage of the Board of Peace and Gaza."
+    },
+    {
+     "outlet": "Politico",
+     "region": "US",
+     "headline": "Gas wars hit Asia",
+     "url": "https://www.politico.com/newsletters/politico-surge/2026/12/17/gas-wars-hit-asia-01217756",
+     "published": "2026-12-17T18:42:51Z",
+     "context": "References Qatar in coverage of gas and LNG markets in Asia."
+    }
+   ]
+  },
+  {
    "id": "2026-12-17-am",
    "runAt": "2026-12-17T11:14:00Z",
    "label": "Thu 17 Dec · Morning",
@@ -9494,122 +9572,6 @@
      "url": "https://apnews.com/article/yemen-houthis-missile-technology-china-parts-iran-2ad930f312484954bcc21cca7e94e571",
      "published": "2026-10-14T19:27:00Z",
      "context": "References Qatar in coverage of the Houthis and Iran-backed regional threats."
-    }
-   ]
-  },
-  {
-   "id": "2026-10-14-am",
-   "runAt": "2026-10-14T09:55:00Z",
-   "label": "Wed 14 Oct · Morning",
-   "brief": "Qatar coverage centered on the economic toll of the Iran war, with the emir saying state revenues fell 42 percent, and on Doha's efforts to rebuild its LNG trade despite Hormuz disruption and damage at Ras Laffan. Israeli outlets also focused on the Qatargate affair and Qatar's ties to Netanyahu's circle, including a report that an aide used an AI chatbot to improve Qatar's image, while US outlets mostly treated Qatar as part of the wider Iran war and energy story.",
-   "stories": [
-    {
-     "outlet": "Bloomberg",
-     "region": "US",
-     "lang": "en",
-     "headline": "Qatar Rewrites Its Gas Playbook With Old Tankers and New Tactics",
-     "url": "https://www.bloomberg.com/news/articles/2026-10-14/qatar-reinvents-lng-trade-to-restore-global-clout-even-as-iran-war-drags",
-     "published": "2026-10-14T04:00:00Z",
-     "summary": "Bloomberg reports that Qatar is reworking how it trades LNG to regain influence while the Iran war continues to disrupt its exports.",
-     "kind": "analysis",
-     "major": false
-    },
-    {
-     "outlet": "The Times of Israel",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Qatar's revenues drop 42 pct over war, ruler says",
-     "url": "https://www.timesofisrael.com/liveblog_entry/qatars-revenues-drop-42-pct-over-war-ruler-says/",
-     "published": "2026-10-13T14:43:01Z",
-     "summary": "Qatar's ruler said state revenues fell 42 percent during the war with Iran.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "Breitbart",
-     "region": "US",
-     "lang": "en",
-     "headline": "Qatar Says State Revenue Down 42 Percent from Iran War",
-     "url": "https://www.breitbart.com/middle-east/2026/10/13/qatar-says-state-revenue-down-42-percent-from-iran-war/",
-     "published": "2026-10-13T17:50:21Z",
-     "summary": "Qatar's emir told the Shura Council that revenue fell 42 percent in the first half of the year, blaming the Hormuz closure and damage at Ras Laffan.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "Israel Hayom",
-     "region": "Israel",
-     "lang": "he",
-     "headline": "Because of the war with Iran: Qatar's revenues drop dramatically",
-     "original_headline": "בגלל המלחמה עם איראן: הצניחה הדרמטית בהכנסות של קטאר",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rZVBEMDkxT0ctWnd4LUdoUldxMlR1NFJmZjFlbVpfU3IxTTNIZnhkLVZad29MWl93OXpWZlhVcXpmVzZobFBmbF9Sb2V6X19vNG9YNjc5YU1rM1Y3QWVRQ0VNQk9sZGNqaVJlUmVUOEdjWEdwWmpBWDhobVlPTzDSAYcBQVVfeXFMUE9aVmVjb2RvWGlJZXFEM1g5VndXTlVuNjFMcHJXZWU4TENqelJMdS1JZkhvY2tQZDRJZTlNM29SSl8tRURkdEVyWkh0SExyUmhyNmljalZhdnppRTRGU3hRYlRNdEJTX25LTVJSMk1ERVRJUjlENGxBRE8zcTFvU0d6RVB2QWVR?oc=5",
-     "published": "2026-10-13T11:46:16Z",
-     "summary": "Israel Hayom reports a sharp fall in Qatari state revenue linked to the Iran war.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "The Times of Israel",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Qatar's emir urges greater Gulf coordination on security, says Israeli officials should be held accountable for Gaza 'genocide'",
-     "url": "https://www.timesofisrael.com/liveblog_entry/qatars-emir-urges-greater-gulf-coordination-on-security-says-israeli-officials-should-be-held-accountable-for-gaza-genocide/",
-     "published": "2026-10-13T10:28:01Z",
-     "summary": "Qatar's emir called for closer Gulf security coordination and for Israeli officials to face accountability over Gaza.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "The Jerusalem Post",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Netanyahu adviser asked ChatGPT to help improve Qatar's image among Israelis, Jews worldwide",
-     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-911536",
-     "published": "2026-10-13T09:44:27Z",
-     "summary": "A report says a Netanyahu aide used ChatGPT to devise ways to improve Qatar's image among Israelis and Jews abroad.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "The Times of Israel",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "The Blogs: Qatargate: Traitors or Pawns?",
-     "url": "https://blogs.timesofisrael.com/qatargate-traitors-or-pawns/",
-     "published": "2026-10-14T07:35:00Z",
-     "summary": "A blogger argues the Qatargate allegations about Netanyahu advisers raise questions of whom they served and demand investigation, while noting they are not yet established fact.",
-     "kind": "opinion",
-     "major": false
-    },
-    {
-     "outlet": "Israel Hayom",
-     "region": "Israel",
-     "lang": "he",
-     "headline": "Speaks of decisive victory, yet gives Hamas oxygen: Netanyahu's forbidden romance with Qatar continues",
-     "original_headline": "מדבר על הכרעה - ונותן לחמאס חמצן: הרומן האסור של נתניהו עם קטאר נמשך",
-     "url": "https://www.israelhayom.co.il/news/politics/article/21618413",
-     "published": "2026-10-13T18:08:09Z",
-     "summary": "Israel Hayom argues that Netanyahu's government continues its ties with Qatar despite its stated goal of defeating Hamas.",
-     "kind": "opinion",
-     "major": false
-    }
-   ],
-   "mentions": [
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "headline": "Saudi stocks slip after attack on Aramco building; Gulf markets mixed",
-     "url": "https://www.reuters.com/world/middle-east/saudi-stocks-slip-after-attack-aramco-building-gulf-markets-mixed-2026-10-14/",
-     "published": "2026-10-14T07:59:43Z",
-     "context": "Gulf markets roundup following the Aramco attack, a regional piece that may reference Qatar's market."
-    },
-    {
-     "outlet": "The Wall Street Journal",
-     "region": "US",
-     "headline": "Oil Prices Rise as Traders Weigh Saudi Aramco Attack Report, Hormuz Shipping Risks",
-     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-weigh-saudi-aramco-attack-report-hormuz-shipping-risks-0f09ed61",
-     "published": "2026-10-14T07:22:00Z",
-     "context": "References Qatar in coverage of Hormuz shipping risks and Gulf oil markets."
     }
    ]
   }
