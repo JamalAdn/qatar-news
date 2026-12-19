@@ -1,6 +1,71 @@
 {
  "editions": [
   {
+   "id": "2026-12-19-pm",
+   "runAt": "2026-12-19T20:00:00Z",
+   "label": "Sat 19 Dec · Evening",
+   "brief": "Coverage of Qatar centred on a report that Hamas leader Yahya Sinwar, shortly before Oct. 7, credited Qatari funds with preventing the movement's collapse. Israeli outlets, Times of Israel and Ynet, presented it as a revelation about Qatari money and Israeli policy toward Hamas. US outlets mostly mentioned Qatar in wider coverage of Iran, Hormuz shipping and Gaza planning.",
+   "stories": [
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Just before Oct. 7, Sinwar said Qatari funds helped prevent Hamas collapse – report",
+     "url": "https://www.timesofisrael.com/just-before-oct-7-sinwar-said-qatari-funds-helped-prevent-hamas-collapse-report",
+     "published": "2026-12-19T19:20:50Z",
+     "summary": "A report says Sinwar told associates weeks before the Oct. 7 attack that money from Qatar kept Hamas from collapsing amid public protests in Gaza.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "Sinwar detailed how Israel and Qatar saved Hamas: \"Tens of thousands protested, we were in real danger\"",
+     "original_headline": "סינוואר פירט איך ישראל וקטאר הצילו את חמאס: \"עשרות אלפים הפגינו, היינו בסכנה אמיתית\"",
+     "url": "https://www.ynet.co.il/news/article/yokra14991677",
+     "published": "2026-12-19T14:03:14Z",
+     "summary": "Ynet reports Sinwar's account of how Israeli and Qatari backing helped Hamas survive a wave of protests before the Oct. 7 attack.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Newsmax",
+     "region": "US",
+     "headline": "Iran: 4 Tankers Ablaze After Strait of Hormuz Blasts",
+     "url": "https://www.newsmax.com/newsfront/iran-tankers-strait-of-hormuz/2026/12/19/id/1280145/",
+     "published": "2026-12-19T17:38:58Z",
+     "context": "References Qatar in coverage of the Strait of Hormuz tanker fires and Iran."
+    },
+    {
+     "outlet": "JNS",
+     "region": "Israel",
+     "headline": "Eisenkot, Liberman advancing plan to destroy Hamas within four months—report",
+     "url": "https://www.jns.org/news/israel-news/eisenkot-liberman-advancing-plan-to-destroy-hamas-within-four-months-report",
+     "published": "2026-12-19T16:20:07Z",
+     "context": "References Qatar in coverage of Israeli plans for Gaza and Hamas."
+    },
+    {
+     "outlet": "Financial Times",
+     "region": "UK",
+     "headline": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+     "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+     "published": "2026-12-19T11:00:00Z",
+     "context": "References Qatar in coverage of the Iran stand-off and US defence policy."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "headline": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+     "published": "2026-12-19T14:56:56Z",
+     "context": "References Qatar in coverage of Gulf oil producers and OPEC dynamics."
+    }
+   ]
+  },
+  {
    "id": "2026-12-19-am",
    "runAt": "2026-12-19T10:20:00Z",
    "label": "Sat 19 Dec · Morning",
@@ -9341,48 +9406,6 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OblVPajVSdm8tamwtZWk0SnJUWGVFckJkbXplYnNtTXNva1dUUDRIOS1lMHpJdzZucHlmXzlGajhhdTN0NlF6Z084ejhzczdzVk1vRVZ5NklxLUFD?oc=5",
      "published": "2026-10-16T10:07:21Z",
      "summary": "Bismuth defended Netanyahu and accused the press of a campaign against him over reports on Egypt-related intelligence and the Qatargate affair.",
-     "kind": "news",
-     "major": false
-    }
-   ],
-   "mentions": []
-  },
-  {
-   "id": "2026-10-16-am",
-   "runAt": "2026-10-16T09:20:00Z",
-   "label": "Fri 16 Oct · Morning",
-   "brief": "Israeli coverage stayed focused on the Qatargate affair, with challenger Naftali Bennett calling the alleged ties between a Netanyahu aide and Qatar an act of treason in the run-up to the election. Israeli outlets also noted that Qatar's emir remained in the hall at a Baku summit while several delegations walked out on President Herzog. In US coverage, the AP revisited President Trump's defense of the Qatari-gifted Air Force One while he campaigned for Republicans.",
-   "stories": [
-    {
-     "outlet": "The Jerusalem Post",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "'The most serious act of treason': Naftali Bennett condemns Benjamin Netanyahu over Qatargate",
-     "url": "https://www.jpost.com/israel-election-2026/article-911904",
-     "published": "2026-10-16T07:27:50Z",
-     "summary": "Opposition leader Naftali Bennett said the Qatargate affair involving Netanyahu adviser Yonatan Urich is the gravest act of treason in Israel's history and urged the prime minister to step down.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "The Jerusalem Post",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Iran, Turkey, Kuwait, Pakistan, PA leave Baku conference when Herzog spoke, but Qatari Emir stayed",
-     "url": "https://www.jpost.com/international/article-911837",
-     "published": "2026-10-15T11:33:00Z",
-     "summary": "Several delegations walked out of President Herzog's address at a Baku summit while Qatar's emir remained in the hall.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "Wire",
-     "lang": "en",
-     "headline": "Trump defends gifted Air Force One from Qatar and makes 2nd Amendment pitch as he campaigns for GOP",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2F4dUp3U3R3dDBwZ0E1S3RqWUlkc1FYUmJPemY1WWphMkpHNmZnTkxmZDhXMmpJcWNBRU5RU1V6b3owRGVIZ09ZRHdXVDc3Ylk5SGh2dlRlRDBYVGVIdXVja3dVQnFKUjlLczFLVFZBZnpvOENYUnJCbnNoc0djaGYtNFNuTXhMWVdwWHVyX0drbzZielVxQVJtSl9ZZlE?oc=5",
-     "published": "2026-10-15T11:09:00Z",
-     "summary": "President Trump again defended the jet gifted by Qatar for use as Air Force One while campaigning for Republican candidates.",
      "kind": "news",
      "major": false
     }
