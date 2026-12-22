@@ -2,11 +2,51 @@
  "editions": [
   {
    "id": "2026-12-22-am",
-   "runAt": "2026-12-21T23:14:28Z",
+   "runAt": "2026-12-22T12:05:00Z",
    "label": "Tue 22 Dec · Morning",
-   "brief": "Qatar coverage was quiet overnight. US and Israeli outlets focused on Hormuz shipping attacks, Gaza security incidents and Israeli politics, with Qatar not a central subject in any new piece.",
-   "stories": [],
-   "mentions": []
+   "brief": "Coverage centred on two threads: documents reported by JNS on how Qatari funds helped Hamas survive a crisis before October 7, and a new QatarEnergy LNG supply deal with South Korea's KOGAS. Israeli-leaning and US outlets framed Qatar mainly through its Hamas ties, while wire coverage treated it as an energy supplier.",
+   "stories": [
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "lang": "en",
+     "headline": "QatarEnergy to supply KOGAS with LNG from 2028 under 3-year deal",
+     "url": "https://www.reuters.com/business/energy/qatarenergy-supply-kogas-with-lng-2028-under-3-year-deal-2026-12-22/",
+     "published": "2026-12-22T07:36:14Z",
+     "summary": "QatarEnergy agreed to deliver liquefied natural gas to South Korea's KOGAS starting in 2028 under a three-year contract.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "JNS",
+     "region": "US",
+     "lang": "en",
+     "headline": "Retrieved documents reveal how Qatar helped Hamas survive its deepest crisis: Report",
+     "url": "https://www.jns.org/news/israel-news/retrieved-documents-reveal-how-qatar-helped-hamas-survive-its-deepest-crisis-report",
+     "published": "2026-12-22T08:22:13Z",
+     "summary": "A report based on documents retrieved in Gaza says Qatari funding helped Hamas weather a severe financial and political crisis before October 7.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "headline": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade",
+     "published": "2026-12-22T05:15:00Z",
+     "context": "References Qatar in coverage of the US blockade of Iran and the Gulf security picture."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Most Gulf bourses in red as investors grow wary of maritime risks, Saudi-Houthi conflict",
+     "url": "https://www.reuters.com/world/middle-east/most-gulf-bourses-red-investors-grow-wary-maritime-risks-saudi-houthi-conflict-2026-12-22/",
+     "published": "2026-12-22T08:10:32Z",
+     "context": "References Qatar's market in a roundup of Gulf stocks amid maritime and regional security risks."
+    }
+   ]
   },
   {
    "id": "2026-12-21-pm",
