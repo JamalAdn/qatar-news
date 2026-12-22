@@ -1,6 +1,26 @@
 {
  "editions": [
   {
+   "id": "2026-12-23-am",
+   "runAt": "2026-12-22T21:41:00Z",
+   "label": "Tue 22 Dec · Evening",
+   "brief": "Qatar coverage was thin this evening. A conservative US outlet focused on Qatari funding of educational materials in American schools, while most Israeli and US attention went to the new Israeli prime minister's first meeting with Trump, where Qatar was at most a background player. Earlier coverage of Qatar's Hamas ties and LNG supply deals is already in the previous edition.",
+   "stories": [
+    {
+     "outlet": "The Daily Wire",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatar-Funded Texts Teach American Kids That Islam Is Fact, Erase Christian And Jewish History",
+     "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQQU9xYUxzQmt5dU8ycS1JS1J2ZWI4a3JGLUNXLWVnQW9Ha2IyLURNekx5dWV2UVRNR2R3d1BLek1ZZWw1UzY4X1BxYmpNZ2pBMVd2WTZZemtqTHhRZzhReTZBZXVHaVpjR1FHMjVnb3lnZkVNQ2t0S3N4M1ZZWEZ2ZWVaTllBSEJzRnFJbDQ2YjBLNU5xdWdyNFZYeWNPQTd5b2Vwekdla09JZmVoN0dweGVma3NhSmlQV21nLXZ3c09mbGNBcGZJb2lKVU51bFFIVEVsTk1VajdGNjk1Mjd1X3hZVHY5U0RPTUVHMmx5dmxjdmRNQWYwdjMzWmtZa2VYM3N3ZUlKOUtVWGc2dzI4UGJUb2puOUFTQnNyRUZsMFhEdEhITEJsQlh0cW1UU1MxUUI1blpCZHZaMFh0MmxmcktyeHFwbDVtU25zSzlZNmt3bzhZNm1qaWxKY0o0QjRIWHFUYnAzRk5HWFM1NXh1N1Z3WlB4Qm53TVlvU1lxc0lfRE9xQUIwdmFNX0Rqel80S2YxWlpPVXVPY0czaTNRYmpVM3AzQ3NCcnNFTGx4UkpsODZSY05oblJCYmRyZw?oc=5",
+     "published": "2026-12-22T15:24:18Z",
+     "summary": "The outlet reports that Arabic-language teaching materials funded by Qatari-linked money and used in US schools present Islam as fact and leave out Christian and Jewish history.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": []
+  },
+  {
    "id": "2026-12-22-am",
    "runAt": "2026-12-22T12:05:00Z",
    "label": "Tue 22 Dec · Morning",
@@ -9265,48 +9285,6 @@
      "context": "References Qatar in coverage of oil markets and Middle East risks."
     }
    ]
-  },
-  {
-   "id": "2026-10-18-pm",
-   "runAt": "2026-10-18T18:50:00Z",
-   "label": "Sun 18 Oct · Evening",
-   "brief": "Israeli outlets led with a new investigation into Qatari money sent to Gaza, reporting that Israeli governments knowingly facilitated roughly $2 billion in transfers that also benefited Hamas. Documents cited show the Netanyahu government asked Qatar to keep the funding flowing. US outlets carried almost no Qatar-focused coverage in this period.",
-   "stories": [
-    {
-     "outlet": "Ynet",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Investigation: Israel Facilitated Transfer of Nearly $2 Billion from Qatar to Gaza, Knowing It Funded Hamas",
-     "url": "https://www.ynetnews.com/article/l9qc4pft1",
-     "published": "2026-10-18T16:37:54Z",
-     "summary": "An investigation reports that Israel helped move close to $2 billion from Qatar into Gaza while aware that part of it funded Hamas.",
-     "kind": "news",
-     "major": true
-    },
-    {
-     "outlet": "Israel Hayom",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Documents reveal Netanyahu government asked Qatar to keep funding Gaza",
-     "url": "https://www.israelhayom.com/2026/10/18/documents-reveal-netanyahu-government-asked-qatar-to-keep-funding-gaza/",
-     "published": "2026-10-18T16:38:24Z",
-     "summary": "Newly revealed documents indicate the Israeli government requested that Qatar continue its financial support to Gaza.",
-     "kind": "news",
-     "major": true
-    },
-    {
-     "outlet": "Ynet",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Report: Netanyahu was warned Qatar's money fueled Hamas before October 7, but kept the cash flowing",
-     "url": "https://www.ynetnews.com/article/r1vspdmhge",
-     "published": "2026-10-18T17:00:47Z",
-     "summary": "A report says Netanyahu received warnings before October 7 that Qatari funds were strengthening Hamas, yet the payments continued.",
-     "kind": "news",
-     "major": false
-    }
-   ],
-   "mentions": []
   }
  ]
 }
