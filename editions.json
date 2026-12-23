@@ -2,23 +2,119 @@
  "editions": [
   {
    "id": "2026-12-23-am",
-   "runAt": "2026-12-22T21:41:00Z",
-   "label": "Tue 22 Dec · Evening",
-   "brief": "Qatar coverage was thin this evening. A conservative US outlet focused on Qatari funding of educational materials in American schools, while most Israeli and US attention went to the new Israeli prime minister's first meeting with Trump, where Qatar was at most a background player. Earlier coverage of Qatar's Hamas ties and LNG supply deals is already in the previous edition.",
+   "runAt": "2026-12-23T11:50:00Z",
+   "label": "Wed 23 Dec · Morning",
+   "brief": "Qatar coverage centered on the attack on a Qatari LNG tanker in the Gulf and what it means for Middle East gas supply and European prices. Israeli outlets also covered the debate in Israel over how to treat Qatar, while US conservative commentary focused on Qatar's ties to Hamas and its funding of educational programs in American schools.",
    "stories": [
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "lang": "en",
+     "headline": "Qatar's Nakilat assesses damage after an LNG tanker was hit in Gulf",
+     "url": "https://www.reuters.com/world/middle-east/qatars-nakilat-assesses-damage-after-an-lng-tanker-was-hit-gulf-2026-12-23/",
+     "published": "2026-12-23T10:55:07Z",
+     "summary": "Qatari shipping firm Nakilat is assessing damage after one of its LNG tankers was hit in the Gulf, following earlier strikes on its vessels this month.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "lang": "en",
+     "headline": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet",
+     "published": "2026-12-23T10:52:52Z",
+     "summary": "Bloomberg reports that restoring Middle East LNG exports depends on an aging and vulnerable tanker fleet, with Qatari shipments at the center.",
+     "kind": "analysis",
+     "major": false
+    },
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Eisenkot calls for Turkey reset, undecided on stance toward Qatar",
+     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-calls-for-turkey-reset-undecided-on-stance-toward-qatar/",
+     "published": "2026-12-23T07:21:48Z",
+     "summary": "Israeli opposition figure Gadi Eisenkot said he has not settled on a stance toward Qatar and wants to consult security agencies before any decision.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "JNS",
+     "region": "US",
+     "lang": "en",
+     "headline": "Western leaders help Qatar whitewash its support for terrorists",
+     "url": "https://www.jns.org/opinion/khaled-abu-toameh/western-leaders-help-qatar-whitewash-its-support-for-terrorists",
+     "published": "2026-12-23T00:00:00Z",
+     "summary": "A JNS column argues that Western leaders are helping Qatar whitewash its record of backing terror groups.",
+     "kind": "opinion",
+     "major": false
+    },
+    {
+     "outlet": "The Washington Times",
+     "region": "US",
+     "lang": "en",
+     "headline": "Washington must demand action from Qatar on Hamas",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFNvSjZjZWhGYXlLaS1mZnduTXgwdVVjSkhCQ2RiTnBYVkNwbHNoM1JvdklmUXpOSTJRRlpOVW9GSVdkUzRwLVIyODVZU195MVJUbE4zcmZsbFBDeDFZZXRVNllUZlZKcmVoM0RmMUNVekJjcENGOWgxLU1vbDI4MzBWZHJQMkZBLUdjRmNOSFowaXluZnc?oc=5",
+     "published": "2026-12-22T23:09:45Z",
+     "summary": "A Washington Times piece argues that Washington should press Qatar to act against Hamas.",
+     "kind": "opinion",
+     "major": false
+    },
     {
      "outlet": "The Daily Wire",
      "region": "US",
      "lang": "en",
      "headline": "Qatar-Funded Texts Teach American Kids That Islam Is Fact, Erase Christian And Jewish History",
-     "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQQU9xYUxzQmt5dU8ycS1JS1J2ZWI4a3JGLUNXLWVnQW9Ha2IyLURNekx5dWV2UVRNR2R3d1BLek1ZZWw1UzY4X1BxYmpNZ2pBMVd2WTZZemtqTHhRZzhReTZBZXVHaVpjR1FHMjVnb3lnZkVNQ2t0S3N4M1ZZWEZ2ZWVaTllBSEJzRnFJbDQ2YjBLNU5xdWdyNFZYeWNPQTd5b2Vwekdla09JZmVoN0dweGVma3NhSmlQV21nLXZ3c09mbGNBcGZJb2lKVU51bFFIVEVsTk1VajdGNjk1Mjd1X3hZVHY5U0RPTUVHMmx5dmxjdmRNQWYwdjMzWmtZa2VYM3N3ZUlKOUtVWGc2dzI4UGJUb2puOUFTQnNyRUZsMFhEdEhITEJsQlh0cW1UU1MxUUI1blpCZHZaMFh0MmxmcktyeHFwbDVtU25zSzlZNmt3bzhZNm1qaWxKY0o0QjRIWHFUYnAzRk5HWFM1NXh1N1Z3WlB4Qm53TVlvU1lxc0lfRE9xQUIwdmFNX0Rqel80S2YxWlpPVXVPY0czaTNRYmpVM3AzQ3NCcnNFTGx4UkpsODZSY05oblJCYmRyZw?oc=5",
-     "published": "2026-12-22T15:24:18Z",
-     "summary": "The outlet reports that Arabic-language teaching materials funded by Qatari-linked money and used in US schools present Islam as fact and leave out Christian and Jewish history.",
-     "kind": "news",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORngxUDVNT09iQzBmWG16VmJweFpsTDU4Tjcxd3I4dldfeXhmaWVCSzFBdHZxazJZNlhrNUNDblBvU3pMZ2RaOF9fR0NJVlg4MnVhNUhMbG1IdXkzSFNYczZmcU14a3dCUFh3ZllLWVhreTdMenlyQ1g5ajVNTHlUQXloY0lHaWh5cmdqRFRrZUh2bVhRYlJBQnRDalpHbUVlTENiRUZwdjY1SkdzQjk4NDkwNVB5cHJfWTNIdkRfTzM?oc=5",
+     "published": "2026-12-22T19:59:06Z",
+     "summary": "The Daily Wire reports on Qatar-funded educational materials used in American schools and criticizes how they present Islam.",
+     "kind": "opinion",
      "major": false
     }
    ],
-   "mentions": []
+   "mentions": [
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Most Gulf bourses ease as shipping risks, regional tensions weigh",
+     "url": "https://www.reuters.com/world/middle-east/most-gulf-bourses-ease-shipping-risks-regional-tensions-weigh-2026-12-23/",
+     "published": "2026-12-23T09:22:40Z",
+     "context": "References Qatar in coverage of Gulf markets and shipping risks."
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "headline": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52",
+     "published": "2026-12-23T08:48:00Z",
+     "context": "References Qatar in coverage of oil prices and the Iran standoff."
+    },
+    {
+     "outlet": "JNS",
+     "region": "US",
+     "headline": "Eisenkot heads home after Trump talks focused on Iran",
+     "url": "https://www.jns.org/news/u-s-news/eisenkot-heads-home-after-trump-talks-focused-on-iran",
+     "published": "2026-12-23T09:15:58Z",
+     "context": "References Qatar in coverage of Israeli talks with Trump focused on Iran."
+    },
+    {
+     "outlet": "Newsmax",
+     "region": "US",
+     "headline": "Protests in Beirut Intensify and Israeli Strikes Kill 3 in Gaza, and Other Mideast News",
+     "url": "https://www.newsmax.com/world/globaltalk/mideast-lebanon-hezbollah-israel-23-december-2026/2026/12/23/id/1280493/",
+     "published": "2026-12-23T09:01:33Z",
+     "context": "References Qatar in a roundup of Middle East news."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "headline": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/european-gas-edges-higher-as-traders-weigh-mideast-developments",
+     "published": "2026-12-23T02:34:00Z",
+     "context": "References Qatar in coverage of LNG tanker attacks near Hormuz and European gas prices."
+    }
+   ]
   },
   {
    "id": "2026-12-22-am",
