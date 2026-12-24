@@ -2,60 +2,46 @@
  "editions": [
   {
    "id": "2026-12-24-am",
-   "runAt": "2026-12-23T21:30:00Z",
+   "runAt": "2026-12-24T11:53:50Z",
    "label": "Thu 24 Dec · Morning",
-   "brief": "Qatar coverage centred on the Gulf energy picture, with attacks on LNG tankers near Hormuz affecting European gas prices, and on Qatar's ties to Hamas. US commentary urged pressure on Doha over Hamas, while Israeli writing weighed Israel's relations with Qatar and Turkey after the war.",
+   "brief": "Qatar coverage was light, with the Gulf security picture around Iran and Hormuz still the backdrop for most regional reporting. An Israeli blog argued that Israel's practical ties with Qatar on Gaza aid, energy and security have outlasted political hostility. US outlets mostly referenced the Gulf through oil, markets and opinion on the Iran war.",
    "stories": [
-    {
-     "outlet": "Bloomberg",
-     "region": "US",
-     "lang": "en",
-     "headline": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVDZTQ2NWbXhKakJSSHZRN1g0WGNpU2hfby1WdlFMMFRKNFJiSzgtblJlSFFMZ2N6cDNYdEhmMlpseTdNWWhIdjFvaVFVSFRlRElvQWYwZWlIVjRQOFJpcnBHVWgwQ1BhV19icXF5OE1VQ2E5V0dGbXA5am1zV1pNLUNjaWNBQzRuTXFXLVRkYVVZUENOOE5jd3B2eG01OVkwcUtvT1RXdGRNQng2ZkRicXNzTEo?oc=5",
-     "published": "2026-12-23T02:34:00Z",
-     "summary": "Two attacks on LNG tankers near the Strait of Hormuz unsettled European gas markets, following the hit on a Qatari Nakilat vessel.",
-     "kind": "news",
-     "major": true
-    },
-    {
-     "outlet": "The Washington Times",
-     "region": "US",
-     "lang": "en",
-     "headline": "Washington must demand action from Qatar on Hamas",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFNvSjZjZWhGYXlLaS1mZnduTXgwdVVjSkhCQ2RiTnBYVkNwbHNoM1JvdklmUXpOSTJRRlpOVW9GSVdkUzRwLVIyODVZU195MVJUbE4zcmZsbFBDeDFZZXRVNllUZlZKcmVoM0RmMUNVekJjcENGOWgxLU1vbDI4MzBWZHJQMkZBLUdjRmNOSFowaXluZnc?oc=5",
-     "published": "2026-12-22T23:09:45Z",
-     "summary": "The paper argues Washington should press Qatar to act against Hamas leaders and funding channels.",
-     "kind": "opinion",
-     "major": false
-    },
     {
      "outlet": "The Times of Israel",
      "region": "Israel",
      "lang": "en",
-     "headline": "Israel, Turkey and Qatar: What War Didn’t Break",
+     "headline": "Israel, Turkey and Qatar: What War Didn't Break",
      "url": "https://blogs.timesofisrael.com/israel-turkey-and-qatar-what-war-didnt-break/",
      "published": "2026-12-23T18:53:00Z",
-     "summary": "A blog post examines how Israel's relations with Turkey and Qatar have fared after the war.",
+     "summary": "A blogger argues that Israel's working links with Qatar on Gaza aid, defense industry, energy and a post-Doha-strike security mechanism have survived political hostility and could be made more predictable with US help.",
      "kind": "opinion",
      "major": false
     }
    ],
    "mentions": [
     {
-     "outlet": "The Wall Street Journal",
+     "outlet": "The New York Times",
      "region": "US",
-     "headline": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
-     "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52",
-     "published": "2026-12-23T20:13:00Z",
-     "context": "References Qatar in coverage of oil markets and Iran tensions."
+     "headline": "Thomas L. Friedman on the 'Shock and Dread' Gripping the Gulf",
+     "url": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
+     "published": "2026-12-24T03:00:00Z",
+     "context": "Opinion on the Iran war and its effect on Gulf states; references Qatar in that wider Gulf context."
     },
     {
-     "outlet": "JNS",
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Most Gulf shares fall as investors retreat from regional risk; ENBD boosts Dubai stocks",
+     "url": "https://www.reuters.com/world/middle-east/most-gulf-shares-fall-investors-retreat-regional-risk-enbd-boosts-dubai-stocks-2026-12-24/",
+     "published": "2026-12-24T08:42:00Z",
+     "context": "References Qatar's market in a roundup of Gulf bourses reacting to regional risk."
+    },
+    {
+     "outlet": "The Wall Street Journal",
      "region": "US",
-     "headline": "Eisenkot: Not in Israel’s interest to make Turkey an enemy",
-     "url": "https://www.jns.org/news/israel-news/eisenkot-not-in-israels-interest-to-make-turkey-an-enemy",
-     "published": "2026-12-23T18:56:57Z",
-     "context": "References Qatar in coverage of Israeli Prime Minister Eisenkot's comments on regional relations with Turkey."
+     "headline": "Oil Extends Losses as Middle East Supply Concerns Ease",
+     "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1",
+     "published": "2026-12-24T07:53:00Z",
+     "context": "References Qatar in coverage of Middle East energy supply concerns."
     }
    ]
   },
