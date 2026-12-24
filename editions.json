@@ -1,6 +1,47 @@
 {
  "editions": [
   {
+   "id": "2026-12-25-am",
+   "runAt": "2026-12-24T21:30:00Z",
+   "label": "Thu 24 Dec · Evening",
+   "brief": "Coverage from the tracked outlets was thin on stories centered on Qatar. Most reporting tied Qatar into wider coverage of the Iran war, Gulf markets and LNG trade, with Israeli outlets focused on Israel's debate over a possible Iran strike and US outlets on energy and the Gulf.",
+   "stories": [],
+   "mentions": [
+    {
+     "outlet": "The New York Times",
+     "region": "US",
+     "headline": "Thomas L. Friedman on the 'Shock and Dread' Gripping the Gulf",
+     "url": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
+     "published": "2026-12-24T03:00:00Z",
+     "context": "References Qatar in opinion coverage of the Iran war and its effect on the Gulf."
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "headline": "Oil Futures End Mixed Ahead of Holiday Weekend",
+     "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1",
+     "published": "2026-12-24T19:21:00Z",
+     "context": "References Qatar in coverage of oil markets and Middle East supply concerns."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Most Gulf shares little changed as investors eschew risk",
+     "url": "https://www.reuters.com/world/middle-east/most-gulf-shares-fall-investors-retreat-regional-risk-enbd-boosts-dubai-stocks-2026-12-24/",
+     "published": "2026-12-24T13:21:38Z",
+     "context": "References Qatar in coverage of Gulf stock markets amid regional risk."
+    },
+    {
+     "outlet": "Newsmax",
+     "region": "US",
+     "headline": "US Eyes $45 Billion LNG Sales to Europe",
+     "url": "https://www.newsmax.com/newsfront/lng-trump-europe/2026/12/24/id/1280637/",
+     "published": "2026-12-24T15:22:45Z",
+     "context": "References Qatar in coverage of US LNG exports to Europe."
+    }
+   ]
+  },
+  {
    "id": "2026-12-24-am",
    "runAt": "2026-12-24T11:53:50Z",
    "label": "Thu 24 Dec · Morning",
@@ -9153,136 +9194,6 @@
      "url": "https://www.foxnews.com/world/sea-mine-crisis-re-emerges-strait-hormuz-tehran-urges-washington-accept-deal",
      "published": "2026-10-20T18:26:18Z",
      "context": "Qatar is mediating the stalled US-Iran talks, and Iran's proposal on reopening the Strait of Hormuz was passed to Washington through Qatar, according to Iran's foreign minister."
-    }
-   ]
-  },
-  {
-   "id": "2026-10-20-am",
-   "runAt": "2026-10-20T09:40:00Z",
-   "label": "Tue 20 Oct · Morning",
-   "brief": "Coverage centered on Israel's Qatargate affair, with Israeli outlets reporting that Netanyahu aide Jonatan Urich reportedly admitted continuing work for Qatar after October 7, and opposition leader Naftali Bennett demanding answers. Reuters reported a Qatari plan for power plants and an LNG supply deal in Lebanon. US coverage was thinner and framed Qatar mainly through criticism of its media and political influence.",
-   "stories": [
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "lang": "en",
-     "headline": "EXCLUSIVE: Qatari electricity lifeline for Lebanon includes two power plants, LNG supply deal",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWTItdGRQank5NVFPZGVycjUxaVZrTFJjRkxJb2VoWHJtdEE5NnUybkZDOTFGQWZ5WS1ZT2dvaFZTNTVwaTdEWWhrcWJSRUozMFlRU3JHWWYtdV9hNEVJMEpIcFhVUGMxcXY1bjdjLWs0bWpqaUVOYWktRmtKTEhqT2xwdXh5cC16aHZOejVyM3FIY3FJOEFvVzFINW90dlp2aWtSZURsb203YkdBVGxkTmpsZmhaemczeWpLVlloeDNEamxtMzZhTQ?oc=5",
-     "published": "2026-10-19T13:49:00Z",
-     "summary": "Qatar is reportedly planning two power plants and an LNG supply deal to ease Lebanon's electricity shortage.",
-     "kind": "news",
-     "major": true
-    },
-    {
-     "outlet": "The Times of Israel",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Report: PM’s aide Urich admitted he kept working for Qatar after Oct. 7, saw no moral problem",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPelp6Y29qYXZzOUZWeUQyMHhYbWxhWTFxR0h0WVRDSk9BMDVybVdkMFdjQTF3RTZXZk9SUjhUb21SWGhhMC1NdDJnZnZrd25aZ1hhWnBIX1NOMlNSTHNuOG1lQS13OGhxVmVkSGNMNXFrYU95eXZuazZLNTBNV0FnT0ZrcWNLZVhLSUwzaGY4Q1RwMnRlTFphNUhHV0FmTDNzMDFQTUFFTi1zSzMwVVB6QWJPY2ZVblUzY05kc0pfRdIBxAFBVV95cUxQOFlZVURNWlZ3S0hJa2hnRURFNkZoTjVBSTkwZEJlWmRxODNnWGRWdlJzTUFrRGhzZThJdWswOTZaNnBuamFrbzhDR1NuaEpyVEM0cXJtUEUweWFXRVZPOWMyeHY1VlJKZXBCS0p4ZHc4RzV3SHBYSERrdjRtUW1jVVlXV1gzT3BUWHJjSm9meEFyWjNRUXNCTGVyenlxNXhqN3MwSXlyRXhhQnN6X3htVkZWLTZYY3RIVTBDbGZ1Z0h5VHVP?oc=5",
-     "published": "2026-10-19T20:22:00Z",
-     "summary": "A report says Netanyahu aide Jonatan Urich told investigators he kept working for Qatar after Oct. 7 and saw no moral problem, and that Qatar paid him hundreds of thousands of shekels.",
-     "kind": "news",
-     "major": true
-    },
-    {
-     "outlet": "Ynet",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Netanyahu adviser Jonatan Urich admits working for Qatar after October 7, report says",
-     "url": "https://www.ynetnews.com/article/hjo8qcxhge",
-     "published": "2026-10-19T18:00:42Z",
-     "summary": "Ynet carries the report that Urich acknowledged working for Qatar after the October 7 attack.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "Haaretz",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Qatargate • Report: Netanyahu adviser admitted to working for Qatar after October 7",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPNTFFUmxtMGlFbzR5ZW9LYW1DTjFpNkxSUVFhUy1WR2xNeXVmQ0haSi03eUFCcWJteHFfd0E5RkRhVU44V0cwcTkzcXlFVV9ta1J4blVpY2tGSjF6dG1HNGxpcFFJVnVjOTF1SU5uQWFaSE1KSUFLWnlEMEhzVDA5VlliU1pRNEVPLVc5MGxMa25TTVRySVNzWm4zR0h3T2dPTENtdHpTQ29hZXdWelpWbzhxZ0NOb2V0c0x3OVBHcjMxa2NiU3RmZGg2cGRyQTJWRkdoUW1tNEUxOUtHR2VaZFpNRFlTeWRkVEtWbFFTMklCMnZ2NGFmNDZXTFYxUnFKVkcxaHFQbU50M3Z1ZWc?oc=5",
-     "published": "2026-10-19T19:30:00Z",
-     "summary": "Haaretz reports in its Qatargate coverage that Urich admitted to working for Qatar after October 7.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "The Jerusalem Post",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Benjamin Netanyahu aide Urich admits to continuing to improve Qatar's image after Oct. 7",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oSmwzdF9TRUhDOW5LOVdyUUhWYzlHbXlWYjBCM0RGS19NSlA4MUwyQTJQWTJWdEphdGlEZnpadkdoaGxYZmxKYnY3T2hpNnN3RmRQaWJXSVk5c2poWUNDTFlpVVpxSGtUbmE5V2kzNnNSN21NenJlbnMwQQ?oc=5",
-     "published": "2026-10-19T21:10:56Z",
-     "summary": "The paper reports that Urich acknowledged continuing to work on Qatar's image after Oct. 7.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "The Times of Israel",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Bennett to Netanyahu: You need to tell the public right now what is going on between you and Qatar",
-     "url": "https://www.timesofisrael.com/liveblog_entry/bennett-to-netanyahu-you-need-to-tell-the-public-right-now-what-is-going-on-between-you-and-qatar/",
-     "published": "2026-10-19T18:43:00Z",
-     "summary": "Opposition leader Naftali Bennett demanded that Netanyahu tell the public now what is going on between him and Qatar.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "The Washington Free Beacon",
-     "region": "US",
-     "lang": "en",
-     "headline": "CNN Is Caught Quietly Deleting Sycophantic Language About Hamas-Loving Qatar Ahead of Network’s For-Profit ‘Global Forum’ With Wolf Blitzer, Christiane Amanpour",
-     "url": "https://freebeacon.com/media/cnn-is-caught-quietly-deleting-sycophantic-language-about-hamas-loving-qatar-ahead-of-networks-for-profit-global-forum-with-wolf-blitzer-christiane-amanpour/",
-     "published": "2026-10-19T22:52:16Z",
-     "summary": "The outlet says CNN quietly removed praise of Qatar from material promoting its Doha forum, framing Qatar as Hamas-friendly.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "JNS",
-     "region": "US",
-     "lang": "en",
-     "headline": "‘The Qatari Candidates’",
-     "url": "https://www.jns.org/opinion/alan-newman/the-qatari-candidates",
-     "published": "2026-10-20T06:33:50Z",
-     "summary": "An opinion piece on Qatari influence over candidates in Israel's election campaign.",
-     "kind": "opinion",
-     "major": false
-    }
-   ],
-   "mentions": [
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "headline": "Most Gulf bourses retreat after Houthis claim attacks on Saudi energy, airport sites",
-     "url": "https://www.reuters.com/world/middle-east/most-gulf-bourses-retreat-after-houthis-claim-attacks-saudi-energy-airport-sites-2026-10-20/",
-     "published": "2026-10-20T08:16:09Z",
-     "context": "References Qatar in coverage of Gulf markets after Houthi attacks on Saudi sites."
-    },
-    {
-     "outlet": "The Wall Street Journal",
-     "region": "US",
-     "headline": "European Gas Prices Rise as Geopolitical Risks Intensify",
-     "url": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-rise-as-geopolitical-risks-intensify-3222a858",
-     "published": "2026-10-20T09:10:00Z",
-     "context": "References Qatar in coverage of European gas prices and Middle East supply risks."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "headline": "Oil majors face spending test from Iran war windfall cash",
-     "url": "https://www.reuters.com/business/energy/oil-majors-face-spending-test-iran-war-windfall-cash-2026-10-20/",
-     "published": "2026-10-20T06:04:00Z",
-     "context": "References Qatar in coverage of oil and gas windfalls from the Iran war."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "headline": "Hormuz could be 'redundant' in five years, replaced by new routes, HSBC CEO says",
-     "url": "https://www.reuters.com/business/energy/hsbc-ceo-says-alternative-routes-could-make-strait-hormuz-redundant-five-years-2026-10-20/",
-     "published": "2026-10-20T06:14:00Z",
-     "context": "References Qatar in coverage of Hormuz shipping risks to Gulf energy exports."
     }
    ]
   }
