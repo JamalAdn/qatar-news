@@ -2,42 +2,91 @@
  "editions": [
   {
    "id": "2026-12-25-am",
-   "runAt": "2026-12-24T21:30:00Z",
-   "label": "Thu 24 Dec · Evening",
-   "brief": "Coverage from the tracked outlets was thin on stories centered on Qatar. Most reporting tied Qatar into wider coverage of the Iran war, Gulf markets and LNG trade, with Israeli outlets focused on Israel's debate over a possible Iran strike and US outlets on energy and the Gulf.",
-   "stories": [],
-   "mentions": [
+   "runAt": "2026-12-25T11:50:00Z",
+   "label": "Fri 25 Dec · Morning",
+   "brief": "Coverage centered on Qatar's energy position and its influence abroad. The New York Times looked at Qatar buying American gas despite its own huge reserves, while US outlets such as JNS and the Washington Times focused on Qatari spending and investment in the United States. Israeli outlets dwelt on the past: a former Mossad chief called the failed Doha strike a catastrophe and Ynet reported on the Qatargate affair in the prime minister's office.",
+   "stories": [
     {
      "outlet": "The New York Times",
      "region": "US",
-     "headline": "Thomas L. Friedman on the 'Shock and Dread' Gripping the Gulf",
-     "url": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
-     "published": "2026-12-24T03:00:00Z",
-     "context": "References Qatar in opinion coverage of the Iran war and its effect on the Gulf."
+     "lang": "en",
+     "headline": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+     "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+     "published": "2026-12-25T10:00:50Z",
+     "summary": "The report examines why Qatar is purchasing American LNG even though it holds vast gas reserves of its own, against the backdrop of the Iran war.",
+     "kind": "news",
+     "major": false
     },
     {
-     "outlet": "The Wall Street Journal",
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "'We failed spectacularly': Barnea says unsuccessful strike on Hamas leaders in Qatar was 'catastrophe,' but led to hostage deal; Qatargate 'troubling,' but not espionage",
+     "url": "https://www.timesofisrael.com/liveblog_entry/barnea-failed-qatar-strike-a-catastrophe-but-led-to-hostage-deal-qatargate-troubling-but-not-espionage/",
+     "published": "2026-12-25T01:04:56Z",
+     "summary": "The former Mossad chief said the failed Israeli strike on Hamas leaders in Qatar was a catastrophe that nonetheless helped bring a hostage deal, and described the Qatargate affair as troubling but not espionage.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet / Yedioth",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "How a warning document rejected by senior intelligence bodies became part of the Qatari influence operation affair in the Prime Minister's Office",
+     "original_headline": "כך הפך מסמך אזהרה שנדחה על ידי גופי המודיעין הבכירים לחלק מפרשה של מבצע ההשפעה הקטארי בלשכת נתניהו",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUeXRsb0VzU3hrMUNfT1Q5WjlGbWhsYllwSDNGbWZod2tOYW5KYWtPUkNwTzFUS3dPSjVDclNqQndBU0gxOXBlZkNMamFXR1haN3gzR2YyZE40UllwaHc?oc=5",
+     "published": "2026-12-24T22:00:00Z",
+     "summary": "Based on the headline, the report traces how an intelligence warning document that senior agencies rejected became part of the affair over Qatari influence in the Prime Minister's Office.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Washington Times",
      "region": "US",
-     "headline": "Oil Futures End Mixed Ahead of Holiday Weekend",
-     "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1",
-     "published": "2026-12-24T19:21:00Z",
-     "context": "References Qatar in coverage of oil markets and Middle East supply concerns."
+     "lang": "en",
+     "headline": "Qatar buys stake in Hollywood studios",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ2ZiTlNjc2dfLUhnNERwVmUyUWZSY3BuUll2ZHNELWUweGt4QkVhT2dLanNuLWYwcFNqcjdfMThiM1otMU1CWEpxMXVtWjJuOTlUSmVMQ0o0bGZhZ3BzSU5OSWxDQnAwWW1rcXBGRHpxemh6SVAtTlVxdVhXM1B3SG1NQUczYTVhdURRRQ?oc=5",
+     "published": "2026-12-24T21:17:00Z",
+     "summary": "The piece reports on Qatari investment in Hollywood studios, part of a wider pattern of Gulf money flowing into US media.",
+     "kind": "news",
+     "major": false
     },
     {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "headline": "Most Gulf shares little changed as investors eschew risk",
-     "url": "https://www.reuters.com/world/middle-east/most-gulf-shares-fall-investors-retreat-regional-risk-enbd-boosts-dubai-stocks-2026-12-24/",
-     "published": "2026-12-24T13:21:38Z",
-     "context": "References Qatar in coverage of Gulf stock markets amid regional risk."
+     "outlet": "JNS",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatar spends billions to buy hidden influence over life in America",
+     "url": "https://www.jns.org/wire/the-focus-project/qatar-spends-billions-to-buy-hidden-influence-over-life-in-america",
+     "published": "2026-12-25T00:34:36Z",
+     "summary": "The article argues that Qatar spends billions to gain quiet influence across American institutions.",
+     "kind": "opinion",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Financial Times",
+     "region": "UK",
+     "headline": "How the Gulf conflict reshaped the global airline map",
+     "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7",
+     "published": "2026-12-25T05:00:09Z",
+     "context": "References Qatar in coverage of how the Gulf conflict has changed global aviation."
+    },
+    {
+     "outlet": "JNS",
+     "region": "US",
+     "headline": "Eisenkot weighs next steps on Iran following Trump talks",
+     "url": "https://www.jns.org/news/israel-news/eisenkot-weighs-next-steps-on-iran-following-trump-talks",
+     "published": "2026-12-25T08:38:58Z",
+     "context": "References Qatar in coverage of Israel's debate over Iran."
     },
     {
      "outlet": "Newsmax",
      "region": "US",
-     "headline": "US Eyes $45 Billion LNG Sales to Europe",
-     "url": "https://www.newsmax.com/newsfront/lng-trump-europe/2026/12/24/id/1280637/",
-     "published": "2026-12-24T15:22:45Z",
-     "context": "References Qatar in coverage of US LNG exports to Europe."
+     "headline": "Israel Says Soldier Likely Killed by Israeli Strikes after Abducted by Hamas, and Other Mideast News",
+     "url": "https://www.newsmax.com/world/globaltalk/christmas-mideast-gaza-25-december-2026/2026/12/25/id/1280694/",
+     "published": "2026-12-25T10:00:45Z",
+     "context": "References Qatar in a roundup of Gaza and Middle East news."
     }
    ]
   },
