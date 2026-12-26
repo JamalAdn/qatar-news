@@ -1,6 +1,23 @@
 {
  "editions": [
   {
+   "id": "2026-12-26-pm",
+   "runAt": "2026-12-26T20:20:00Z",
+   "label": "Sat 26 Dec · Evening",
+   "brief": "Coverage centered on Qatar was quiet this evening, with most attention on Gaza, Iran and Iraq-related tensions. Reporting on where Hamas leaders are based, including Turkey's reported protection of its chief, continued to shape the wider conversation about Qatar's mediation role.",
+   "stories": [],
+   "mentions": [
+    {
+     "outlet": "BBC",
+     "region": "UK",
+     "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
+     "published": "2026-12-26T19:03:00Z",
+     "context": "References Qatar in coverage of Israeli threats to Hamas leaders based abroad."
+    }
+   ]
+  },
+  {
    "id": "2026-12-26-am",
    "runAt": "2026-12-26T11:30:00Z",
    "label": "Sat 26 Dec · Morning",
@@ -9143,57 +9160,6 @@
      "url": "https://www.dailywire.com/news/the-globalist-corruption-handing-trump-and-netanyahu-a-major-win",
      "published": "2026-10-21T17:54:50Z",
      "context": "Discusses the Qatargate affair, in which Belgian authorities allege Qatar and Morocco used cash and gifts to influence EU policy."
-    }
-   ]
-  },
-  {
-   "id": "2026-10-21-am",
-   "runAt": "2026-10-21T09:40:00Z",
-   "label": "Wed 21 Oct · Morning",
-   "brief": "Coverage centered on Qatar's mediation between Washington and Tehran, with a Qatari delegation reported in Tehran, and on Israel's election campaign, where Naftali Bennett pledged to declare Qatar an enemy state. Israeli outlets framed Qatar mainly through domestic politics and Gaza, while US and wire coverage focused on diplomacy, with a US envoy speaking at a security forum in Doha.",
-   "stories": [
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "lang": "en",
-     "headline": "Iran's Nournews says Qatari delegation arrives in Tehran",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWFOdG1rbGRYNW1JcmtDLVJnd09ZU1BzblphekFRZ0hROHJVbzN2T29JbGxrSFJRMUxOclBoYjdaRXJvQV9zZmpRV0pfZFVLZjhmaUhfWDVVTTNYNDVGZVJ4NWhqQ0NFNFdQdm9KalNkcTBOTzdRRW54dER2Z0VlM1dLWWo1a1RETU1SYmFCRXJHTll4eU51bUZyNUVEQy1IV2swTGIydXJzQQ?oc=5",
-     "published": "2026-10-20T20:33:08Z",
-     "summary": "Iranian media reported that a Qatari delegation had arrived in the Iranian capital, in a sign that Doha's mediation between Iran and the United States continues.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "The Jerusalem Post",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Bennett pledges to maintain Yellow Line in Gaza, declare Qatar enemy state, redirect national funds",
-     "url": "https://www.jpost.com/israel-election-2026/article-912343",
-     "published": "2026-10-20T23:03:48Z",
-     "summary": "Election candidate Naftali Bennett vowed to keep Israeli forces at the Yellow Line in Gaza and to designate Qatar an enemy state if he becomes prime minister.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "JNS",
-     "region": "US",
-     "lang": "en",
-     "headline": "Barrack: Iran is 'not an evil regime'",
-     "url": "https://www.jns.org/news/u-s-news/barrack-iran-is-not-an-evil-regime",
-     "published": "2026-10-21T07:25:15Z",
-     "summary": "Speaking at a security forum in Doha, US envoy Tom Barrack said Iran is not an evil regime while calling the Revolutionary Guards an adversary.",
-     "kind": "news",
-     "major": false
-    }
-   ],
-   "mentions": [
-    {
-     "outlet": "Breitbart",
-     "region": "US",
-     "headline": "Saudi Arabia Postpones Major Investment Conference After Houthi Attacks",
-     "url": "https://www.breitbart.com/middle-east/2026/10/20/saudi-arabia-postpones-major-investment-conference-after-houthi-attacks/",
-     "published": "2026-10-21T03:15:01Z",
-     "context": "Notes that Qatar and the UAE canceled or rescheduled some events earlier this year because of Iranian missile and drone attacks."
     }
    ]
   }
