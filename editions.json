@@ -2,9 +2,9 @@
  "editions": [
   {
    "id": "2026-12-26-am",
-   "runAt": "2026-12-25T21:35:00Z",
-   "label": "Fri 25 Dec · Evening",
-   "brief": "Qatar coverage was light in the evening, centered on Hamas's presence in Doha and Qatari money in the United States. Breitbart relayed an Israeli report that Hamas leaders are shifting their base to Istanbul, while the Daily Wire focused on Qatari-linked funding of a Hollywood studio distributing a Gaza documentary. Both US pieces framed Qatar through its ties to Hamas and Israel-related controversy.",
+   "runAt": "2026-12-26T11:30:00Z",
+   "label": "Sat 26 Dec · Morning",
+   "brief": "Qatar coverage was light after Christmas. Breitbart, citing an Israeli report, said Hamas is shifting its main activity from Doha to Istanbul, while Maariv in Israel returned to the economic cost of the Iran war for Qatar's gas exports. A Daily Wire piece focused on Qatari money behind a Hollywood studio, showing the more critical US conservative framing, and Israeli outlets leaned on Qatar's finances and the fallout of the war.",
    "stories": [
     {
      "outlet": "Breitbart",
@@ -12,8 +12,20 @@
      "lang": "en",
      "headline": "Report: Hamas Leaders Relocate from Qatar to Erdoğan's Istanbul",
      "url": "https://www.breitbart.com/middle-east/2026/12/25/report-hamas-leaders-relocate-from-qatar-erdogans-istanbul/",
-     "published": "2026-12-25T19:50:46Z",
-     "summary": "Citing Israel's Channel 14, the piece says Hamas's main activities are moving from Qatar to Turkey, though the group keeps a representative office in Doha.",
+     "published": "2026-12-26T02:13:42Z",
+     "summary": "Citing Israel's Channel 14, the report says Hamas is moving its main activities from Qatar to Istanbul after the 2025 Doha strike, while keeping a representative office in Qatar.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Maariv",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "Iran dealt Qatar a $20 billion blow, and it is forced to change course",
+     "original_headline": "איראן הנחיתה מכה של 20 מיליארד דולר על קטאר - והיא נאלצת לשנות כיוון",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ybVBaOWpRczRONVppQU5HeU5Ud0lLODM3dk9HRnR3MGJTNE1DR08zQndLTk1fS2tsZDlfQTE3N2l6Yk56Q0tlQy1hd0trd2hFbWRrZ2R3ZmtGQVZqWElKQ29wdlVKczJNT2I3ZTE2Zw?oc=5",
+     "published": "2026-12-25T17:20:02Z",
+     "summary": "Maariv looks at the roughly $20 billion in annual losses Qatar faces after Iranian attacks hit its LNG export capacity and how Doha is adjusting.",
      "kind": "news",
      "major": false
     },
@@ -22,45 +34,37 @@
      "region": "US",
      "lang": "en",
      "headline": "Qatari Cash Backs Hollywood Studio Pushing Anti-Israel Documentary",
-     "url": "https://www.dailywire.com/news/qatari-cash-backs-hollywood-studio-pushing-anti-israel-documentary",
-     "published": "2026-12-25T15:19:40Z",
-     "summary": "The report says Qatari-linked capital funds a firm that took a majority stake in the studio Neon, which is co-distributing a Gaza documentary the Israeli military disputes.",
-     "kind": "news",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWGhQRV9fS0VNZGRNMllORlNwUHFmTUFrRHlrU0V5TDhBdWhPajNlSDB3WmRXeDlfZmVBOEp1UktFa0NyU2FBcVlsLWZiWmFranlaWHBwanVUNDYxTWdmRU5OcnBmZVg2QUx3cmo1b2ZPUTdUVklvd2hMaGdMUzJnbU9id0xpQVl5WXh2Xy1RLUY0VjFLV0lCRW9QejdFUQ?oc=5",
+     "published": "2026-12-25T16:22:27Z",
+     "summary": "The piece criticizes Qatari-linked funding behind a Hollywood studio that is distributing a documentary critical of Israel.",
+     "kind": "opinion",
      "major": false
     }
    ],
    "mentions": [
     {
+     "outlet": "Associated Press",
+     "region": "Wire",
+     "headline": "Iran-US war coverage mentioning Qatar",
+     "url": "https://apnews.com/article/iran-us-war-trump-qatar-c38770b168faf5e094e96c1e1e212cff",
+     "published": "2026-12-26T06:06:44Z",
+     "context": "References Qatar in coverage of the US-Iran war and Trump."
+    },
+    {
+     "outlet": "BBC",
+     "region": "UK",
+     "headline": "Al Jazeera network banned from operating in Pakistan",
+     "url": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+     "published": "2026-12-26T07:05:51Z",
+     "context": "Reports Pakistan's ban on Al Jazeera, the Qatar-based network."
+    },
+    {
      "outlet": "The New York Times",
      "region": "US",
-     "headline": "Iranian Drones and U.S. Politics Test the Gulf's A.I. Ambitions",
-     "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-     "published": "2026-12-25T15:30:56Z",
-     "context": "Covers Gulf AI ambitions under Iranian drone threat and US export controls, a field in which Qatar is among the investing Gulf states."
-    },
-    {
-     "outlet": "Fox News",
-     "region": "US",
-     "headline": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-     "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-     "published": "2026-12-25T19:15:48Z",
-     "context": "References Qatar in coverage of the Iran war and threats to Gulf-based infrastructure."
-    },
-    {
-     "outlet": "The Washington Post (AP)",
-     "region": "Wire",
-     "headline": "Pakistan closes Al Jazeera's Islamabad bureau over regulatory issues",
-     "url": "https://apnews.com/article/pakistan-al-jazeera-permit-attack-coverage-islamabad-a431eee64d0350a861c3c2539b44e818",
-     "published": "2026-12-25T20:27:18Z",
-     "context": "Concerns the closure of the Islamabad bureau of Al Jazeera, the Qatar-based broadcaster."
-    },
-    {
-     "outlet": "New York Post",
-     "region": "US",
-     "headline": "Iran war forces airlines to fly 46 million extra miles as jet fuel costs soar by $120B: report",
-     "url": "https://nypost.com/2026/12/25/business/iran-war-forces-airlines-to-fly-46-million-extra-miles-as-fuel-costs-soar-by-120b-report/",
-     "published": "2026-12-25T19:00:00Z",
-     "context": "References Qatar in coverage of how the Iran war reshaped Gulf air routes and airline costs."
+     "headline": "Pakistan Shuts Down Al Jazeera's Islamabad Bureau",
+     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+     "published": "2026-12-26T10:08:14Z",
+     "context": "Reports Pakistan closing the Islamabad bureau of Qatar-based Al Jazeera."
     }
    ]
   },
