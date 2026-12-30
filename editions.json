@@ -1,6 +1,52 @@
 {
  "editions": [
   {
+   "id": "2026-12-30-pm",
+   "runAt": "2026-12-30T12:15:00Z",
+   "label": "Wed 30 Dec · Midday",
+   "brief": "Qatar coverage was thin in this window. Hebrew press followed the Israeli political fight over Bennett's proposal to label Qatar an enemy state, with reports of a possible coalition counter-move. US outlets mainly referenced Gulf states in wider coverage of the Iran war, regional markets and US-Gulf ties.",
+   "stories": [
+    {
+     "outlet": "Maariv",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "Bennett wants to declare Qatar an enemy state, but the coalition is preparing a surprise for him",
+     "original_headline": "בנט רוצה להכריז על קטאר כמדינת אויב - אבל הקואליציה מכינה לו הפתעה",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55SHJuRnA5MGZ3Tmx2eDJMSjVKNGUwMGJGMHNsZ1ZfUlZkNXlKOThWOWZaUjkwd0tKYktjWlE4ZFJlWnZFVHVhdVM4ZkxEbXlyd1pQbzhXam9jNUJ4dDlqRlk4Snc?oc=5",
+     "published": "2026-12-29T14:21:00Z",
+     "summary": "Maariv reports on Naftali Bennett's push to designate Qatar an enemy state and a possible coalition move in response.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "headline": "The Emir's Double Dilemma: Why Arab Monarchies Need America More Than You Think",
+     "url": "https://blogs.timesofisrael.com/the-emirs-double-dilemma-why-arab-monarchies-need-america-more-than-you-think/",
+     "published": "2026-12-30T08:19:00Z",
+     "context": "A blog post on Gulf monarchies' reliance on the US that cites Qatar's hosting of a Turkish base and the 2017 blockade."
+    },
+    {
+     "outlet": "The Washington Post",
+     "region": "US",
+     "headline": "Inside Trump's deceptive war on Iran",
+     "url": "https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran/",
+     "published": "2026-12-30T11:32:05Z",
+     "context": "References Qatar in coverage of the Iran war."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Gulf bourses gain as investors shrug off shipping risks in the region",
+     "url": "https://www.reuters.com/world/middle-east/gulf-bourses-gain-investors-shrug-off-shipping-risks-region-2026-12-30/",
+     "published": "2026-12-30T08:54:43Z",
+     "context": "Regional market report that typically covers Qatar's stock index amid Gulf shipping risks."
+    }
+   ]
+  },
+  {
    "id": "2026-12-30-am",
    "runAt": "2026-12-29T22:25:00Z",
    "label": "Tue 29 Dec · Night",
@@ -8894,67 +8940,6 @@
      "url": "https://www.reuters.com/world/middle-east/gulf-bourses-slip-houthi-saudi-clashes-rattle-investors-2026-10-25/",
      "published": "2026-10-25T07:39:43Z",
      "context": "Reuters Gulf market reports of this kind track the Qatari index alongside other regional bourses reacting to the Houthi-Saudi fighting."
-    }
-   ]
-  },
-  {
-   "id": "2026-10-24-pm",
-   "runAt": "2026-10-24T19:05:00Z",
-   "label": "Sat 24 Oct · Evening",
-   "brief": "Qatar coverage was thin this evening. The main item was a report that QatarEnergy is in talks to buy US LNG from a Louisiana plant, as it works to make up for capacity lost to the war with Iran. Qatar also featured in wider US coverage of Iran talks and of US intelligence warnings about Iranian plots, while Israeli outlets were focused on the coming election and the Hebron operation.",
-   "stories": [
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "lang": "en",
-     "headline": "Top LNG exporter QatarEnergy in talks to buy US LNG from Woodside's Louisiana plant",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWo4ZHBtWXB5blhDUlU3d0lLRXRUX2NfeUVuY3FQSjYzenBjVlppVDA3Nk42VnJaUWtMQWtLZzdLSTNPMWhDc1NmSjVJa1UzN1pGb2dTWEg0Q2lHTzVjamdndGVZRml5VGFjSnlJcjAzcHdwQ21EUkxNZGdiclJjNkYySnFkVVVzYThVV2FGcThsS3hfb25jZTZXdzZxRE45ejF0YzNYcjBjc1pVTFlidElOWWxjeG9zdHZqdldQUUQ?oc=5",
-     "published": "2026-10-23T22:16:02Z",
-     "summary": "QatarEnergy is reportedly negotiating to purchase US-produced LNG from Woodside's Louisiana facility as part of a broader hunt for long-term American supply.",
-     "kind": "news",
-     "major": false
-    }
-   ],
-   "mentions": [
-    {
-     "outlet": "The Washington Post",
-     "region": "US",
-     "headline": "Iran remains open to talks with US under Pakistan-brokered deal, envoy says",
-     "url": "https://www.washingtonpost.com/world/2026/10/24/pakistan-iran-us-talks-hormuz/c2142ec0-cfc2-11f1-ac04-9f58578a68b4_story.html",
-     "published": "2026-10-24T17:30:57Z",
-     "context": "References Qatar in coverage of Pakistan-brokered US-Iran talks over Hormuz."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "headline": "Iran has ramped up efforts to target US personnel, intelligence memo warns",
-     "url": "https://www.reuters.com/world/middle-east/iran-has-ramped-up-efforts-target-us-personnel-intelligence-memo-warns-2026-10-24/",
-     "published": "2026-10-24T16:03:43Z",
-     "context": "References Qatar in coverage of a US intelligence memo on Iranian plots against Americans in the Middle East."
-    },
-    {
-     "outlet": "New York Post",
-     "region": "US",
-     "headline": "Iran is boosting efforts to target Americans in Mideast, US Intel warns",
-     "url": "https://nypost.com/2026/10/24/us-news/us-intel-iran-boosting-efforts-to-hit-americans-in-mideast/",
-     "published": "2026-10-24T13:44:00Z",
-     "context": "References Qatar in coverage of Iranian efforts to target Americans in the Middle East."
-    },
-    {
-     "outlet": "The Daily Wire",
-     "region": "US",
-     "headline": "Intel Chief Warns Iranian Plots Against Americans Have Reached ‘Advanced Stages,’ Memo Says",
-     "url": "https://www.dailywire.com/news/intel-chief-warns-iranian-plots-against-americans-have-reached-advanced-stages-memo-says?author=Drew+Berkemeyer&category=News&elementPosition=undefined&row=0&rowType=Vertical+List&title=Intel+Chief+Warns+Iranian+Plots+Against+Americans+Have+Reached+%E2%80%98Advanced+Stages%E2%80%99",
-     "published": "2026-10-24T18:48:25Z",
-     "context": "References Qatar in coverage of US intelligence warnings about advanced Iranian plots."
-    },
-    {
-     "outlet": "Newsmax",
-     "region": "US",
-     "headline": "State Dept Updates Mideast Warnings Amid Iran Threats",
-     "url": "https://www.newsmax.com/newsfront/state-department-warnings-iran/2026/10/24/id/1273888/",
-     "published": "2026-10-24T14:54:00Z",
-     "context": "References Qatar in coverage of updated State Department Middle East warnings amid Iran threats."
     }
    ]
   }
