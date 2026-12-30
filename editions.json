@@ -1,6 +1,31 @@
 {
  "editions": [
   {
+   "id": "2026-12-31-am",
+   "runAt": "2026-12-30T22:25:00Z",
+   "label": "Wed 30 Dec · Evening",
+   "brief": "Qatar coverage was quiet in this window, with no stories centred on Doha from the tracked outlets. Qatar appeared mainly in wider US coverage of the Iran war and Gulf energy shipping, while the Israeli debate over labelling Qatar an enemy state had already been covered earlier.",
+   "stories": [],
+   "mentions": [
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "headline": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
+     "published": "2026-12-30T16:05:06Z",
+     "context": "References Qatar and Gulf energy exports in coverage of Iranian attacks on regional oil shipping."
+    },
+    {
+     "outlet": "JNS",
+     "region": "US",
+     "headline": "Iranian military chief: Revenge for Khamenei's killing is 'certain'",
+     "url": "https://www.jns.org/news/world/iranian-military-chief-revenge-for-khameneis-killing-is-certain",
+     "published": "2026-12-30T20:05:35Z",
+     "context": "References Qatar in coverage of Iranian threats of retaliation against the US and Israel."
+    }
+   ]
+  },
+  {
    "id": "2026-12-30-pm",
    "runAt": "2026-12-30T12:15:00Z",
    "label": "Wed 30 Dec · Midday",
@@ -8911,35 +8936,6 @@
      "url": "https://www.newsmax.com/newsfront/iran-undersea-cables-strait-of-hormuz/2026/10/25/id/1273958/",
      "published": "2026-10-25T16:42:27Z",
      "context": "References Qatar in coverage of Iran's threats to Gulf infrastructure and the Strait of Hormuz."
-    }
-   ]
-  },
-  {
-   "id": "2026-10-25-am",
-   "runAt": "2026-10-25T09:25:00Z",
-   "label": "Sun 25 Oct · Morning",
-   "brief": "Qatar coverage was light this morning. Bloomberg reported that Brookfield is opening a Doha office, building on its AI infrastructure partnership with the Qatar Investment Authority. Elsewhere Qatar appeared mainly as part of wider Gulf coverage of the Houthi-Saudi fighting, while Israeli outlets were focused on the coming election and on Iranian threats.",
-   "stories": [
-    {
-     "outlet": "Bloomberg",
-     "region": "US",
-     "lang": "en",
-     "headline": "Brookfield to Open Doha Office to Deepen Its Middle East Reach",
-     "url": "https://www.bloomberg.com/news/articles/2026-10-25/brookfield-to-open-doha-office-to-deepen-its-middle-east-reach",
-     "published": "2026-10-25T08:47:01Z",
-     "summary": "Brookfield plans to set up an office in Doha as it expands its presence in the Middle East, following its joint AI infrastructure venture with Qatar's sovereign wealth fund.",
-     "kind": "news",
-     "major": false
-    }
-   ],
-   "mentions": [
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "headline": "Gulf bourses slip as Houthi-Saudi clashes rattle investors",
-     "url": "https://www.reuters.com/world/middle-east/gulf-bourses-slip-houthi-saudi-clashes-rattle-investors-2026-10-25/",
-     "published": "2026-10-25T07:39:43Z",
-     "context": "Reuters Gulf market reports of this kind track the Qatari index alongside other regional bourses reacting to the Houthi-Saudi fighting."
     }
    ]
   }
