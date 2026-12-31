@@ -1,6 +1,103 @@
 {
  "editions": [
   {
+   "id": "2027-01-01-am",
+   "runAt": "2026-12-31T22:04:39Z",
+   "label": "Thu 31 Dec · Evening",
+   "brief": "Qatar coverage centered on a call between the emir and President Trump about preventing a wider regional conflict as reports suggest new US strikes on Iran may be under consideration. Israeli outlets also revisited the 2025 Doha strike on Hamas leaders and the history of Qatari payments to Gaza. Coverage in US outlets treated Qatar mainly as a side note in wider Iran stories.",
+   "stories": [
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatari emir and Trump discuss preventing a widening of regional conflict amid talk of a US attack on Iran",
+     "url": "https://www.timesofisrael.com/liveblog_entry/qatari-emir-trump-discuss-efforts-to-prevent-widening-of-regional-conflict-statement-says/",
+     "published": "2026-12-31T20:51:25Z",
+     "summary": "A statement said Qatar's emir and President Trump spoke about efforts to keep the regional conflict from spreading as reports circulate of possible new US strikes on Iran.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatari emir, Donald Trump discuss efforts to prevent widening of regional conflict",
+     "url": "https://www.jpost.com/middle-east/article-920014",
+     "published": "2026-12-31T20:46:46Z",
+     "summary": "The call between the emir and Trump centered on de-escalation in the region, according to the Qatari side.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatar: Emir spoke with Trump, the two discussed calming the situation in the region",
+     "url": "https://www.ynetnews.com/article/pogw986y2",
+     "published": "2026-12-31T20:28:31Z",
+     "summary": "Qatari officials said the emir and Trump discussed calming tensions across the region.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Top Netanyahu aide claims US leak allowed Hamas leaders to survive 2025 Doha strike",
+     "url": "https://www.timesofisrael.com/top-netanyahu-aide-claims-us-leak-allowed-hamas-leaders-to-survive-2025-doha-strike/",
+     "published": "2026-12-31T20:21:34Z",
+     "summary": "A former senior Netanyahu aide said an American leak let Hamas leaders escape the Israeli strike in Doha in 2025.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Barnea: I argued with Netanyahu about Qatari payments to Gaza, but he didn't listen",
+     "url": "https://www.timesofisrael.com/liveblog_entry/barnea-i-argued-with-netanyahu-about-qatari-payments-to-gaza-but-he-didnt-listen/",
+     "published": "2026-12-31T21:41:25Z",
+     "summary": "The former Mossad chief said he objected to Qatari funds going to Gaza but Netanyahu did not heed his warnings.",
+     "kind": "news",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+     "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
+     "published": "2026-12-31T21:13:56Z",
+     "context": "References Qatar in coverage of Iran's warning over renewed US strikes."
+    },
+    {
+     "outlet": "CNN",
+     "region": "US",
+     "headline": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+     "url": "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
+     "published": "2026-12-31T19:21:37Z",
+     "context": "References Qatar in coverage of deadlocked US-Iran talks and possible new strikes."
+    },
+    {
+     "outlet": "The Guardian",
+     "region": "UK",
+     "headline": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+     "published": "2026-12-31T17:04:00Z",
+     "context": "References Qatar in coverage of oil prices and Gulf risk over possible new US strikes on Iran."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "Wire",
+     "headline": "UN peacekeepers’ nearly 50-year mandate in Lebanon is ending, and other Mideast news",
+     "url": "https://apnews.com/article/mideast-iran-yemen-saudi-december-31-2026-a1b7ead821411f0d34101360d4d8e21c",
+     "published": "2026-12-31T19:43:00Z",
+     "context": "References Qatar in a roundup of Middle East news."
+    }
+   ]
+  },
+  {
    "id": "2026-12-31-pm",
    "runAt": "2026-12-31T12:45:00Z",
    "label": "Thu 31 Dec · Midday",
@@ -8810,75 +8907,6 @@
      "url": "https://www.wsj.com/business/energy-oil/italys-eni-expects-more-gas-drilling-offshore-europe-as-supply-concerns-mount-1fc6d567",
      "published": "2026-10-27T07:14:00Z",
      "context": "References Qatar in coverage of European gas supply concerns."
-    }
-   ]
-  },
-  {
-   "id": "2026-10-26-am",
-   "runAt": "2026-10-26T10:35:00Z",
-   "label": "Mon 26 Oct · Morning",
-   "brief": "Coverage of Qatar was light this morning after a busy night of reporting on its mediation in Tehran. The Times of Israel followed the Qatargate affair, with a report that police suspect a Netanyahu aide was paid over $500,000 for pro-Qatar work. US and UK outlets treated Qatar mainly as one player in wider Iran diplomacy, Gulf security and energy market stories.",
-   "stories": [
-    {
-     "outlet": "The Times of Israel",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Report: Urich was paid over $500,000 for pro-Qatar work, police suspect",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREk0R2xoYXBqaWJ1YTVtTC1kLXBwREQ0R28wVzlvS2FXZFNnTnZXUEtDYm9hdl9qT1VVV0FXUF9DejBuODJnbG5mbUhTTF95bE1RcEVybldodzk0LU5qRXZONkNRbnhweEN0a2hrTmhnMjUza3k3V21qY0VIdG9PTXZOZ0pDMW43Q295eUtXQnNWMDJLUTFFVnJ5d0VSbFNrWlpwTWM2aEM0bl8xb0NraHZLYw?oc=5",
-     "published": "2026-10-25T19:31:22Z",
-     "summary": "Police reportedly suspect that Netanyahu aide Jonatan Urich received more than half a million dollars for work promoting Qatar's interests in the Qatargate probe.",
-     "kind": "news",
-     "major": false
-    }
-   ],
-   "mentions": [
-    {
-     "outlet": "Financial Times",
-     "region": "UK",
-     "headline": "Iran hosts regional powers for talks to prevent renewed escalation",
-     "url": "https://www.ft.com/content/7f6943d3-b089-49a7-a0bc-a6f677c09802?syn-25a6b1a6=1",
-     "published": "2026-10-26T09:33:47Z",
-     "context": "References Qatar in coverage of regional powers meeting in Iran to prevent renewed escalation."
-    },
-    {
-     "outlet": "The Washington Post",
-     "region": "US",
-     "headline": "Delegations meet in Iran with Mideast region on edge over potential for renewed fighting",
-     "url": "https://www.washingtonpost.com/world/2026/10/26/iran-israel-us-war-10-26-2026/46889280-d10e-11f1-9931-2a41b76fc976_story.html",
-     "published": "2026-10-26T09:02:38Z",
-     "context": "References Qatar in coverage of delegations meeting in Iran amid fears of renewed fighting."
-    },
-    {
-     "outlet": "Bloomberg",
-     "region": "US",
-     "headline": "Top Saudi, Turkish Officials Travel to Iran to Quell War Tension",
-     "url": "https://www.bloomberg.com/news/articles/2026-10-26/top-saudi-turkish-officials-travel-to-iran-to-quell-war-tension",
-     "published": "2026-10-26T07:44:00Z",
-     "context": "References Qatar in coverage of Gulf and regional diplomacy to calm Iran war tensions."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "headline": "Middle East markets rebound as diplomacy fuels hopes of easing Iran hostilities",
-     "url": "https://www.reuters.com/world/middle-east/middle-east-markets-rebound-diplomacy-fuels-hopes-easing-iran-hostilities-2026-10-26/",
-     "published": "2026-10-26T08:37:42Z",
-     "context": "References Qatar in coverage of Middle East markets and diplomacy over Iran hostilities."
-    },
-    {
-     "outlet": "The Wall Street Journal",
-     "region": "US",
-     "headline": "European Gas at Four-Year High on Winter Supply Fears",
-     "url": "https://www.wsj.com/finance/commodities-futures/european-gas-at-four-year-high-on-winter-supply-fears-b7dd5145",
-     "published": "2026-10-26T09:47:00Z",
-     "context": "References Qatar in coverage of European gas prices and winter supply concerns."
-    },
-    {
-     "outlet": "Bloomberg",
-     "region": "US",
-     "headline": "European Gas Hits €97 for First Time Since 2022 on Winter Risks",
-     "url": "https://www.bloomberg.com/news/articles/2026-10-26/european-gas-hits-97-for-first-time-since-2022-on-winter-risks",
-     "published": "2026-10-26T07:50:38Z",
-     "context": "References Qatar in coverage of European gas prices and winter supply risks."
     }
    ]
   }
