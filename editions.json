@@ -1,6 +1,90 @@
 {
  "editions": [
   {
+   "id": "2027-01-01-pm",
+   "runAt": "2027-01-01T13:10:00Z",
+   "label": "Fri 1 Jan · Afternoon",
+   "brief": "Qatar featured mainly as a diplomatic intermediary, with its emir speaking to President Trump about calming regional tensions and Qatari ministers reportedly joining a planned visit to Tehran to revive US-Iran talks. Israeli outlets also revisited the 2025 Israeli strike in Doha, focusing on claims that a US leak let Hamas leaders escape. US coverage centered on the diplomacy, while the Israeli pieces focused on the strike and its lessons.",
+   "stories": [
+    {
+     "outlet": "JNS",
+     "region": "US",
+     "lang": "en",
+     "headline": "Five foreign ministers plan Tehran visit to revive US-Iran talks",
+     "url": "https://www.jns.org/news/world/five-foreign-ministers-plan-tehran-visit-to-revive-us-iran-talks",
+     "published": "2027-01-01T07:57:55Z",
+     "summary": "Foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to visit Tehran to help break the deadlock in US-Iran talks.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatari emir, Trump discuss efforts to prevent widening of regional conflict, statement says",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55SHJuRnA5MGZ3Tmx2eDJMSjVKNGUwMGJGMHNsZ1ZfUlZkNXlKOThWOWZaUjkwd0tKYktjWlE4ZFJlWnZFVHVhdVM4ZkxEbXlyd1pQbzhXam9jNUJ4dDlqRlk4Snc?oc=5",
+     "published": "2026-12-31T20:46:46Z",
+     "summary": "Qatar's emir and President Trump spoke by phone about preventing the regional conflict from widening, according to a Qatari statement.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "Qatar: Emir spoke with Trump, the two discussed calming the situation in the region",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iNmNVS29BRDNGczZjMHN2N1VySWV1Y2RLZVJiWDB0bmhDcHZFblF2OXoxY1RfTE9OSUdrUmVtbFQtUFIyZ0hZODQ3S2pGSDJ3empJak44aW1RN2U4R3ZDQVpKRzUzUjAwWk00czZtQ2hnajFmYVRDVXNpZw?oc=5",
+     "published": "2026-12-31T20:28:31Z",
+     "summary": "Qatar said its emir and Trump discussed ways to calm tensions in the region.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "JNS",
+     "region": "US",
+     "lang": "en",
+     "headline": "Netanyahu's Cabinet secretary: Hamas leaders survived Doha strike due to US leak",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEI1cmJNZmh2WTFPR1h6RHF1UFc2dXJOSFRWd2JFZ2NZVkU4aXFjYWk0NmJvbThRc1AzUTR3N0QxdzRBaGVmMjJpRDRtMXdIUjdCNmM2X2NWLUNIRTBBbGRCRmxRLWZnSlNyS2lzTTJxcjJrZWdTMW1mMjVuRURTTTM2cGd2RGxTSkhtV1BhNk9SWXQ0dnVyZDJQWENPT0Y4QjlyZXRsVWFRblROQk1iMmhTZUFhQQ?oc=5",
+     "published": "2026-12-31T18:04:45Z",
+     "summary": "Netanyahu's Cabinet secretary said Hamas leaders survived the 2025 Israeli strike in Doha because of a leak from the US side.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "Washington Examiner",
+     "region": "US",
+     "lang": "en",
+     "headline": "Delusions in Doha: An unusual conference in an unstable and uncertain Middle East",
+     "url": "https://www.washingtonexaminer.com/premium/4846384/delusions-in-doha/",
+     "published": "2027-01-01T10:40:00Z",
+     "summary": "A column describing a conference held in Doha against a backdrop of regional instability.",
+     "kind": "opinion",
+     "major": false
+    },
+    {
+     "outlet": "The Times of Israel",
+     "region": "Israel",
+     "lang": "en",
+     "headline": "After Doha, Eisenkot Must End Pre-Strike Briefings",
+     "url": "https://blogs.timesofisrael.com/after-doha-eisenkot-must-end-pre-strike-briefings/",
+     "published": "2026-12-31T22:48:00Z",
+     "summary": "A blog post argues that briefing allies before strikes, as happened before the 2025 Doha operation, creates risks and should stop.",
+     "kind": "opinion",
+     "major": false
+    }
+   ],
+   "mentions": [
+    {
+     "outlet": "The New York Times",
+     "region": "US",
+     "headline": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+     "published": "2027-01-01T11:31:28Z",
+     "context": "References regional powers, reportedly including Qatar, in coverage of planned talks in Tehran over the US-Iran standoff."
+    }
+   ]
+  },
+  {
    "id": "2027-01-01-am",
    "runAt": "2026-12-31T22:04:39Z",
    "label": "Thu 31 Dec · Evening",
@@ -8832,81 +8916,6 @@
      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-hormuz-shipping-risks-persist-7df58bc8",
      "published": "2026-10-27T19:20:15Z",
      "context": "References Qatar in coverage of oil markets and Hormuz shipping risks."
-    }
-   ]
-  },
-  {
-   "id": "2026-10-27-am",
-   "runAt": "2026-10-27T10:05:00Z",
-   "label": "Tue 27 Oct · Morning",
-   "brief": "Qatar coverage focused on Emir Tamim's planned Moscow meeting with Putin on the same day as Iran's president, and on Qatar prolonging its LNG force majeure for an Italian buyer through December. Israeli outlets reported the Moscow diplomacy as part of the Iran file, while wire and US coverage touched Qatar mainly through energy supply and Gulf diplomacy.",
-   "stories": [
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "lang": "en",
-     "headline": "Qatar extends force majeure on LNG cargoes to Italy's Edison until end-December",
-     "url": "https://www.reuters.com/business/energy/qatar-extends-force-majeure-lng-cargoes-italys-edison-until-end-december-2026-10-27/",
-     "published": "2026-10-27T09:50:57Z",
-     "summary": "Qatar has prolonged its force majeure on LNG deliveries to Italian utility Edison through the end of December.",
-     "kind": "news",
-     "major": true
-    },
-    {
-     "outlet": "The Jerusalem Post",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Putin to meet Iran's Pezeshkian, Emir of Qatar on Tuesday in Moscow, Kremlin says",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-912941",
-     "published": "2026-10-26T15:10:04Z",
-     "summary": "The Kremlin said Putin will receive Qatar's emir and Iran's president in Moscow on Tuesday.",
-     "kind": "news",
-     "major": false
-    },
-    {
-     "outlet": "The Times of Israel",
-     "region": "Israel",
-     "lang": "en",
-     "headline": "Putin to meet Iran's Pezeshkian, emir of Qatar on Tuesday in Moscow",
-     "url": "https://www.timesofisrael.com/liveblog_entry/putin-to-meet-irans-pezeshkian-emir-of-qatar-on-tuesday-in-moscow/",
-     "published": "2026-10-26T10:29:00Z",
-     "summary": "The Kremlin announced that Putin will meet the Qatari emir and the Iranian president in Moscow on Tuesday.",
-     "kind": "news",
-     "major": false
-    }
-   ],
-   "mentions": [
-    {
-     "outlet": "Reuters",
-     "region": "Wire",
-     "headline": "Gulf bourses rise as Saudi defence pact countries push for peace",
-     "url": "https://www.reuters.com/world/middle-east/gulf-bourses-rise-saudi-defence-pact-countries-push-peace-2026-10-27/",
-     "published": "2026-10-27T08:02:33Z",
-     "context": "References Qatar in coverage of Gulf markets and regional peace efforts."
-    },
-    {
-     "outlet": "The Wall Street Journal",
-     "region": "US",
-     "headline": "Oil Prices Fall as Traders Assess Iran Diplomacy, Saudi Attacks",
-     "url": "https://www.wsj.com/world/middle-east/oil-prices-fall-as-traders-assess-iran-diplomacy-saudi-attacks-95bb0210",
-     "published": "2026-10-27T07:33:00Z",
-     "context": "References Qatar in coverage of oil markets and Iran diplomacy."
-    },
-    {
-     "outlet": "Bloomberg",
-     "region": "US",
-     "headline": "Oil Declines as Diplomacy Offers Hope of Mideast Deescalation",
-     "url": "https://www.bloomberg.com/news/articles/2026-10-26/latest-oil-market-news-and-analysis-for-oct-27",
-     "published": "2026-10-27T07:20:18Z",
-     "context": "References Qatar in coverage of oil markets and Middle East de-escalation."
-    },
-    {
-     "outlet": "The Wall Street Journal",
-     "region": "US",
-     "headline": "Exclusive | Italy's Eni Expects More Gas Drilling Offshore Europe as Supply Concerns Mount",
-     "url": "https://www.wsj.com/business/energy-oil/italys-eni-expects-more-gas-drilling-offshore-europe-as-supply-concerns-mount-1fc6d567",
-     "published": "2026-10-27T07:14:00Z",
-     "context": "References Qatar in coverage of European gas supply concerns."
     }
    ]
   }
