@@ -2,49 +2,164 @@
  "editions": [
   {
    "id": "2027-01-02-am",
-   "runAt": "2027-01-01T22:30:00Z",
-   "label": "Fri 1 Jan · Evening",
-   "brief": "Qatar featured mainly as one of the mediating states whose foreign ministers are expected in Tehran on Sunday for talks meant to revive US-Iran diplomacy, while Washington reportedly leans on them to stay away. Coverage from Israeli and US outlets alike tied this to Donald Trump's deliberations over renewed strikes on Iran, with Israeli reporting stressing Israel's alert posture and US wire-style coverage focusing on the regional diplomacy.",
+   "runAt": "2027-01-02T11:44:32Z",
+   "label": "Sat 2 Jan · Morning",
+   "brief": "Qatar was pulled directly into the renewed US-Israeli war with Iran, with reports of drone and missile attacks, a damaged building in Doha and QatarEnergy suspending all port operations. US outlets focused on the energy and market impact and on Gulf states' failed efforts to restrain Washington, while Israeli outlets tracked live alerts and damage reports in Doha.",
    "stories": [
     {
-     "outlet": "The Times of Israel",
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "lang": "en",
+     "headline": "QatarEnergy Suspends All Operations at Its Ports",
+     "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatarenergy-suspends-all-operations-at-its-ports-wKygVVftG5uljJZdfvWG",
+     "published": "2027-01-02T01:43:00Z",
+     "summary": "QatarEnergy halted activity at all of its ports as Iranian threats against Gulf energy infrastructure grew.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "US",
+     "lang": "en",
+     "headline": "QatarEnergy Suspends Port Operations After Iranian Threat",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+     "published": "2027-01-02T09:06:58Z",
+     "summary": "The state energy company suspended port operations after Iran warned it could target Gulf oil and gas terminals.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatar Says Iranian Attack Hits Industrial Area",
+     "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatar-says-iranian-attack-hits-industrial-area-59LJLGBuuZDSCh73BSfU",
+     "published": "2027-01-02T01:43:00Z",
+     "summary": "Qatari authorities said an Iranian attack struck an industrial area in the country.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "lang": "en",
+     "headline": "Qatar Says It Intercepted Aerial Attacks",
+     "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatar-says-it-intercepted-aerial-attacks-36tfABKqcqhBsPl7bRaQ",
+     "published": "2027-01-02T01:43:00Z",
+     "summary": "Qatar reported that its air defenses intercepted incoming aerial attacks during the renewed Iran escalation.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Ynet",
      "region": "Israel",
      "lang": "en",
-     "headline": "US pressuring Muslim mediating countries not to hold Sunday summit in Iran — diplomat",
-     "url": "https://www.timesofisrael.com/liveblog_entry/us-pressuring-muslim-mediating-countries-not-to-hold-sunday-summit-in-iran-diplomat/",
-     "published": "2027-01-01T18:56:39Z",
-     "summary": "An Arab diplomat says Washington is urging Qatar, Turkey, Saudi Arabia, Egypt and Pakistan to keep their foreign ministers from travelling to Tehran for Sunday's meeting.",
+     "headline": "Qatar: Drone strike damages building in Doha, no casualties",
+     "url": "https://www.ynetnews.com/article/jroak1tfb",
+     "published": "2027-01-02T10:07:58Z",
+     "summary": "A drone strike damaged a building in Doha's Education City, and Qatar's Interior Ministry said no one was hurt.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Ynet",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "Qatar: US embassy in Doha hit in drone attack",
+     "original_headline": "קטאר: נפגעה שגרירות ארה\"ב בדוחא בתקיפת כטב\"ם",
+     "url": "https://www.ynet.co.il/news/article/ryvsf8lg7g",
+     "published": "2027-01-02T11:06:09Z",
+     "summary": "Ynet reported that a drone strike in Doha affected the US embassy compound.",
+     "kind": "news",
+     "major": true
+    },
+    {
+     "outlet": "Israel Hayom",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "Qatar: The security threat has been removed",
+     "original_headline": "קטאר: האיום הביטחוני הוסר",
+     "url": "https://www.israelhayom.co.il/israelnow/article/22193712",
+     "published": "2027-01-02T08:59:30Z",
+     "summary": "Qatar announced that the security threat that had triggered alerts was over.",
      "kind": "news",
      "major": false
     },
     {
-     "outlet": "Breitbart",
+     "outlet": "N12",
+     "region": "Israel",
+     "lang": "he",
+     "headline": "Iran threatens to attack Gulf oil terminals, oil jumps to $97",
+     "original_headline": "איראן מאיימת לתקוף מסופי נפט במפרץ, הנפט מזנק ל-97 דולר",
+     "url": "https://www.mako.co.il/finances-news/Article-04a6be513a5d2a1034.htm",
+     "published": "2027-01-02T09:04:00Z",
+     "summary": "Iranian threats against Gulf oil terminals pushed crude prices sharply higher.",
+     "kind": "news",
+     "major": false
+    },
+    {
+     "outlet": "The New York Times",
      "region": "US",
      "lang": "en",
-     "headline": "Iran will meet with regional foreign ministers as tensions rise, and other Mideast news",
-     "url": "https://www.breitbart.com/news/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
-     "published": "2027-01-01T21:35:09Z",
-     "summary": "Qatar is listed with Pakistan, Turkey, Egypt and Saudi Arabia among countries whose foreign ministers are expected at a regional security meeting in Tehran on Sunday.",
-     "kind": "news",
+     "headline": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+     "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+     "published": "2027-01-02T10:57:43Z",
+     "summary": "Gulf states including Qatar face renewed Iranian fire after failing to dissuade Washington from striking Iran.",
+     "kind": "analysis",
+     "major": false
+    },
+    {
+     "outlet": "Axios",
+     "region": "US",
+     "lang": "en",
+     "headline": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3l5QzZaTHdnZTVNdTkwTkxyT0JObjNQV2hXY3ByaUpxSEpNaUFZTEdoUUcwX2xPdXF1TmkwZUdpNExxRlBtYUZkR09CZVJrZEh2dF9UU3NZT0ctTmt5RlJ0ZWJZYk1Ocy1Ndm42ZXB3S20xT1JmVzFWX1Z1cl91bQ?oc=5",
+     "published": "2027-01-02T03:46:36Z",
+     "summary": "Gulf leaders had lobbied against new strikes and now face Iranian retaliation on their territory.",
+     "kind": "analysis",
      "major": false
     }
    ],
    "mentions": [
     {
-     "outlet": "The New York Times",
+     "outlet": "The Wall Street Journal",
      "region": "US",
-     "headline": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-     "published": "2027-01-01T20:11:27Z",
-     "context": "Covers Iran's planned talks with regional powers, a process in which Qatar is among the mediating states."
+     "headline": "Oil Could Hit $100 a Barrel as Iran Strikes Freeze Hormuz Shipping",
+     "url": "https://www.wsj.com/article/oil-could-hit-100-a-barrel-as-iran-strikes-freeze-hormuz-shipping-1edd2f42",
+     "published": "2027-01-02T10:37:00Z",
+     "context": "Covers Hormuz shipping disruption, which affects Qatari LNG and oil exports."
     },
     {
-     "outlet": "The Guardian",
+     "outlet": "Bloomberg",
+     "region": "US",
+     "headline": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+     "published": "2027-01-02T10:31:00Z",
+     "context": "References Qatar in coverage of Hormuz shipping and the Iran conflict."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Wire",
+     "headline": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+     "url": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/",
+     "published": "2027-01-02T11:16:00Z",
+     "context": "References Qatar in coverage of Gulf flight disruptions from the Iran conflict."
+    },
+    {
+     "outlet": "Financial Times",
      "region": "UK",
-     "headline": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-     "published": "2027-01-01T20:35:00Z",
-     "context": "References Qatar in coverage of the regional diplomacy around Iran and possible US strikes."
+     "headline": "Attacks severely disrupt Gulf air travel",
+     "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40",
+     "published": "2027-01-02T09:54:00Z",
+     "context": "References Qatar in coverage of Gulf aviation hit by Iranian attacks."
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "region": "US",
+     "headline": "Trump Threatens to 'Obliterate' Iran Energy if Tehran Hits Back at Gulf Oil",
+     "url": "https://www.wsj.com/article/trump-threatens-to-obliterate-iran-energy-if-tehran-hits-back-at-gulf-oil-004c6237",
+     "published": "2027-01-02T07:00:00Z",
+     "context": "References Qatar in coverage of threats to Gulf energy infrastructure."
     }
    ]
   },
